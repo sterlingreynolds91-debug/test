@@ -62,21 +62,17 @@ This space is where I share my learning journey, projects, and experiences as I 
 
 ---
 
+<div align="center">
+
 ## 🛠️ Tech Stack
 
-### 🔗 Programming & Query Languages
-
-<div align="center">
+### 💻 Programming & Query Languages
 
 ![Python](https://img.shields.io/badge/Python-1F6FEB?style=for-the-badge&logo=python&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-2C5364?style=for-the-badge&logo=mysql&logoColor=white)
 ![R](https://img.shields.io/badge/R-3A7CA5?style=for-the-badge&logo=r&logoColor=white)
 
-</div>
-
-### Data Analytics & Visualization
-
-<div align="center">
+### 📊 Data Analytics & Visualization
 
 ![Power BI](https://img.shields.io/badge/Power_BI-D4A017?style=for-the-badge&logo=powerbi&logoColor=white)
 ![Tableau](https://img.shields.io/badge/Tableau-C8702A?style=for-the-badge&logo=tableau&logoColor=white)
@@ -85,20 +81,12 @@ This space is where I share my learning journey, projects, and experiences as I 
 ![NumPy](https://img.shields.io/badge/NumPy-4C6A92?style=for-the-badge&logo=numpy&logoColor=white)
 ![Statistics](https://img.shields.io/badge/Statistics-2F81F7?style=for-the-badge&logo=googleanalytics&logoColor=white)
 
-</div>
-
 ### ⚙️ Methodologies & Concepts
-
-<div align="center">
 
 ![Agile](https://img.shields.io/badge/Agile-1B4965?style=for-the-badge&logo=agile&logoColor=white)
 ![SaaS](https://img.shields.io/badge/SaaS-5A6ACF?style=for-the-badge&logo=icloud&logoColor=white)
 
-</div>
-
-### 🔗 Coding Platforms & Profiles
-
-<div align="center">
+### 🏆 Coding Platforms & Profiles
 
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/surajrc4/)
 [![HackerRank](https://img.shields.io/badge/HackerRank-00EA64?style=for-the-badge&logo=hackerrank&logoColor=white)](https://www.hackerrank.com/profile/surajrc4)
@@ -108,9 +96,9 @@ This space is where I share my learning journey, projects, and experiences as I 
 
 ---
 
-## 🌐 Socials
-
 <div align="center">
+
+## 🌐 Socials
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/surajrc4)
 [![X](https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/surajrc4)
