@@ -1,10 +1,10 @@
 <div align="center">
 
-![Header](https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:2C5364,100:2F81F7&height=200&section=header&text=Suraj%20Chavan&fontSize=52&fontColor=ffffff&fontAlignY=36&desc=Curious%20Mind%20%E2%80%A2%20Problem%20Solver&descAlignY=58)
+![Header](https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:2C5364,100:2F81F7&height=200&section=header&text=Suraj%20Chavan&fontSize=52&fontColor=ffffff&fontAlignY=36&desc=Data%20Analyst%20%E2%80%A2%20Business%20Analyst%20%E2%80%A2%20Curious%20Mind%20%E2%80%A2%20Problem%20Solver&descAlignY=58)
 
-# 🚀 Hey there, great to see you! I'm Suraj 👨‍💻
+# 🌟 Hey there, 😃 I'm Suraj 👋
 
-![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=22&pause=1000&color=2F81F7&center=true&vCenter=true&width=650&lines=The+guy+who+enjoys+a+good+dataset;Queries%2C+dashboards+and+answers;Turning+data+into+actionable+insights)
+![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=20&pause=1000&color=2F81F7&width=650&lines=Data+Analyst+·+Business+Analyst;SQL+%7C+Python+%7C+Power+BI+%7C+Tableau;Business+Intelligence+Enthusiast;Turning+Data+into+Actionable+Insights)
 
 **📊 Data Analyst &nbsp;•&nbsp; Business Analyst &nbsp;•&nbsp; SQL &nbsp;•&nbsp; Python &nbsp;•&nbsp; Power BI &nbsp;•&nbsp; Tableau**
 
@@ -98,7 +98,7 @@ This space is where I share my learning journey, projects, and experiences as I 
 
 <div align="center">
 
-## 🌐 Socials
+## 🌐 Let's Connect
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/surajrc4)
 [![X](https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/surajrc4)
