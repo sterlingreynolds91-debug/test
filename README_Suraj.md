@@ -11,9 +11,7 @@
 *I turn raw data into clear insights, interactive dashboards and practical business solutions.*
 
 </div>
-
 ---
-
 ### 👋 About Me
 
 I'm **Suraj Chavan**, a **Computer Science and Engineering graduate** and a **Data Analyst** passionate about helping businesses make faster, data-driven decisions using **Power BI, Tableau, Excel, SQL, and Python**.
@@ -35,9 +33,7 @@ This space is where I share my learning journey, projects, and experiences as I 
 | 💡 | Experimenting with ideas and building new solutions |
 
 > 🧭 *Good analysis starts with a good question.*
-
 ---
-
 ## 🚀 What I Work On
 
 ### 📊 Data Analytics & Visualization
@@ -59,11 +55,7 @@ This space is where I share my learning journey, projects, and experiences as I 
 - Exploratory Data Analysis (EDA)
 
 🍪 **You bring the curiosity, I'll bring the code.** 💻
-
 ---
-
-<div align="center">
-
 ## 🛠️ Tech Stack
 
 ### 💻 Programming & Query Languages
@@ -91,9 +83,6 @@ This space is where I share my learning journey, projects, and experiences as I 
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/surajrc4/)
 [![HackerRank](https://img.shields.io/badge/HackerRank-00EA64?style=for-the-badge&logo=hackerrank&logoColor=white)](https://www.hackerrank.com/profile/surajrc4)
 [![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/u/surajrc4)
-
-</div>
-
 ---
 
 <div align="center">
