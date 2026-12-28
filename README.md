@@ -1,803 +1,1603 @@
-# 50 banner styles
+# 100 dark blue and violet banner styles
 
-Pick a number. Open "Code" under it and copy both lines over the Header and Footer lines in your README.
+Pick a number, open "Code" and copy both lines into your README.
 
-## 1. Egg
+## 1. Waving, midnight to violet
 
-![Header](https://capsule-render.vercel.app/api?type=egg&color=0:310C0C,50:6D3117,100:B68C20&height=200&section=header&text=Suraj%20Chavan&fontSize=52&fontColor=ffffff&fontAlignY=36&desc=Data%20Analyst%20%E2%80%A2%20Business%20Analyst%20%E2%80%A2%20Curious%20Mind%20%E2%80%A2%20Problem%20Solver&descAlignY=58)
+![Header](https://capsule-render.vercel.app/api?type=waving&color=0:0B1354,100:5B21B6&height=200&section=header&text=Suraj%20Chavan&fontSize=52&fontColor=ffffff&fontAlignY=36&desc=Data%20Analyst%20%E2%80%A2%20Business%20Analyst%20%E2%80%A2%20Curious%20Mind%20%E2%80%A2%20Problem%20Solver&descAlignY=58)
 
-![Footer](https://capsule-render.vercel.app/api?type=egg&color=0:310C0C,50:6D3117,100:B68C20&height=120&section=footer)
+![Footer](https://capsule-render.vercel.app/api?type=waving&color=0:0B1354,100:5B21B6&height=120&section=footer)
 
 <details><summary>Code</summary>
 
 ```markdown
-![Header](https://capsule-render.vercel.app/api?type=egg&color=0:310C0C,50:6D3117,100:B68C20&height=200&section=header&text=Suraj%20Chavan&fontSize=52&fontColor=ffffff&fontAlignY=36&desc=Data%20Analyst%20%E2%80%A2%20Business%20Analyst%20%E2%80%A2%20Curious%20Mind%20%E2%80%A2%20Problem%20Solver&descAlignY=58)
+![Header](https://capsule-render.vercel.app/api?type=waving&color=0:0B1354,100:5B21B6&height=200&section=header&text=Suraj%20Chavan&fontSize=52&fontColor=ffffff&fontAlignY=36&desc=Data%20Analyst%20%E2%80%A2%20Business%20Analyst%20%E2%80%A2%20Curious%20Mind%20%E2%80%A2%20Problem%20Solver&descAlignY=58)
 
-![Footer](https://capsule-render.vercel.app/api?type=egg&color=0:310C0C,50:6D3117,100:B68C20&height=120&section=footer)
+![Footer](https://capsule-render.vercel.app/api?type=waving&color=0:0B1354,100:5B21B6&height=120&section=footer)
 ```
 
 </details>
 
-## 2. Slice
+## 2. Waving, midnight to violet, mirrored
 
-![Header](https://capsule-render.vercel.app/api?type=slice&color=0:31110C,50:6D3B17,100:B69E20&height=200&section=header&text=Suraj%20Chavan&fontSize=52&fontColor=ffffff&fontAlignY=36&desc=Data%20Analyst%20%E2%80%A2%20Business%20Analyst%20%E2%80%A2%20Curious%20Mind%20%E2%80%A2%20Problem%20Solver&descAlignY=58)
+![Header](https://capsule-render.vercel.app/api?type=waving&reversal=true&color=0:0B1354,100:5B21B6&height=200&section=header&text=Suraj%20Chavan&fontSize=52&fontColor=ffffff&fontAlignY=36&desc=Data%20Analyst%20%E2%80%A2%20Business%20Analyst%20%E2%80%A2%20Curious%20Mind%20%E2%80%A2%20Problem%20Solver&descAlignY=58)
 
-![Footer](https://capsule-render.vercel.app/api?type=slice&color=0:31110C,50:6D3B17,100:B69E20&height=120&section=footer)
+![Footer](https://capsule-render.vercel.app/api?type=waving&reversal=true&color=0:0B1354,100:5B21B6&height=120&section=footer)
 
 <details><summary>Code</summary>
 
 ```markdown
-![Header](https://capsule-render.vercel.app/api?type=slice&color=0:31110C,50:6D3B17,100:B69E20&height=200&section=header&text=Suraj%20Chavan&fontSize=52&fontColor=ffffff&fontAlignY=36&desc=Data%20Analyst%20%E2%80%A2%20Business%20Analyst%20%E2%80%A2%20Curious%20Mind%20%E2%80%A2%20Problem%20Solver&descAlignY=58)
+![Header](https://capsule-render.vercel.app/api?type=waving&reversal=true&color=0:0B1354,100:5B21B6&height=200&section=header&text=Suraj%20Chavan&fontSize=52&fontColor=ffffff&fontAlignY=36&desc=Data%20Analyst%20%E2%80%A2%20Business%20Analyst%20%E2%80%A2%20Curious%20Mind%20%E2%80%A2%20Problem%20Solver&descAlignY=58)
 
-![Footer](https://capsule-render.vercel.app/api?type=slice&color=0:31110C,50:6D3B17,100:B69E20&height=120&section=footer)
+![Footer](https://capsule-render.vercel.app/api?type=waving&reversal=true&color=0:0B1354,100:5B21B6&height=120&section=footer)
 ```
 
 </details>
 
-## 3. Slice mirrored
+## 3. Wave, midnight to violet
 
-![Header](https://capsule-render.vercel.app/api?type=slice&reversal=true&color=0:31150C,50:6D4617,100:B6B020&height=200&section=header&text=Suraj%20Chavan&fontSize=52&fontColor=ffffff&fontAlignY=36&desc=Data%20Analyst%20%E2%80%A2%20Business%20Analyst%20%E2%80%A2%20Curious%20Mind%20%E2%80%A2%20Problem%20Solver&descAlignY=58)
+![Header](https://capsule-render.vercel.app/api?type=wave&color=0:0B1354,100:5B21B6&height=200&section=header&text=Suraj%20Chavan&fontSize=52&fontColor=ffffff&fontAlignY=36&desc=Data%20Analyst%20%E2%80%A2%20Business%20Analyst%20%E2%80%A2%20Curious%20Mind%20%E2%80%A2%20Problem%20Solver&descAlignY=58)
 
-![Footer](https://capsule-render.vercel.app/api?type=slice&reversal=true&color=0:31150C,50:6D4617,100:B6B020&height=120&section=footer)
+![Footer](https://capsule-render.vercel.app/api?type=wave&color=0:0B1354,100:5B21B6&height=120&section=footer)
 
 <details><summary>Code</summary>
 
 ```markdown
-![Header](https://capsule-render.vercel.app/api?type=slice&reversal=true&color=0:31150C,50:6D4617,100:B6B020&height=200&section=header&text=Suraj%20Chavan&fontSize=52&fontColor=ffffff&fontAlignY=36&desc=Data%20Analyst%20%E2%80%A2%20Business%20Analyst%20%E2%80%A2%20Curious%20Mind%20%E2%80%A2%20Problem%20Solver&descAlignY=58)
+![Header](https://capsule-render.vercel.app/api?type=wave&color=0:0B1354,100:5B21B6&height=200&section=header&text=Suraj%20Chavan&fontSize=52&fontColor=ffffff&fontAlignY=36&desc=Data%20Analyst%20%E2%80%A2%20Business%20Analyst%20%E2%80%A2%20Curious%20Mind%20%E2%80%A2%20Problem%20Solver&descAlignY=58)
 
-![Footer](https://capsule-render.vercel.app/api?type=slice&reversal=true&color=0:31150C,50:6D4617,100:B6B020&height=120&section=footer)
+![Footer](https://capsule-render.vercel.app/api?type=wave&color=0:0B1354,100:5B21B6&height=120&section=footer)
 ```
 
 </details>
 
-## 4. Soft
+## 4. Wave, midnight to violet, mirrored
 
-![Header](https://capsule-render.vercel.app/api?type=soft&color=0:31190C,50:6D5017,100:AAB620&height=200&section=header&text=Suraj%20Chavan&fontSize=52&fontColor=ffffff&fontAlignY=36&desc=Data%20Analyst%20%E2%80%A2%20Business%20Analyst%20%E2%80%A2%20Curious%20Mind%20%E2%80%A2%20Problem%20Solver&descAlignY=58)
+![Header](https://capsule-render.vercel.app/api?type=wave&reversal=true&color=0:0B1354,100:5B21B6&height=200&section=header&text=Suraj%20Chavan&fontSize=52&fontColor=ffffff&fontAlignY=36&desc=Data%20Analyst%20%E2%80%A2%20Business%20Analyst%20%E2%80%A2%20Curious%20Mind%20%E2%80%A2%20Problem%20Solver&descAlignY=58)
 
-![Footer](https://capsule-render.vercel.app/api?type=soft&color=0:31190C,50:6D5017,100:AAB620&height=120&section=footer)
+![Footer](https://capsule-render.vercel.app/api?type=wave&reversal=true&color=0:0B1354,100:5B21B6&height=120&section=footer)
 
 <details><summary>Code</summary>
 
 ```markdown
-![Header](https://capsule-render.vercel.app/api?type=soft&color=0:31190C,50:6D5017,100:AAB620&height=200&section=header&text=Suraj%20Chavan&fontSize=52&fontColor=ffffff&fontAlignY=36&desc=Data%20Analyst%20%E2%80%A2%20Business%20Analyst%20%E2%80%A2%20Curious%20Mind%20%E2%80%A2%20Problem%20Solver&descAlignY=58)
+![Header](https://capsule-render.vercel.app/api?type=wave&reversal=true&color=0:0B1354,100:5B21B6&height=200&section=header&text=Suraj%20Chavan&fontSize=52&fontColor=ffffff&fontAlignY=36&desc=Data%20Analyst%20%E2%80%A2%20Business%20Analyst%20%E2%80%A2%20Curious%20Mind%20%E2%80%A2%20Problem%20Solver&descAlignY=58)
 
-![Footer](https://capsule-render.vercel.app/api?type=soft&color=0:31190C,50:6D5017,100:AAB620&height=120&section=footer)
+![Footer](https://capsule-render.vercel.app/api?type=wave&reversal=true&color=0:0B1354,100:5B21B6&height=120&section=footer)
 ```
 
 </details>
 
-## 5. Rounded
+## 5. Egg, midnight to violet
 
-![Header](https://capsule-render.vercel.app/api?type=rounded&color=0:311E0C,50:6D5A17,100:98B620&height=200&section=header&text=Suraj%20Chavan&fontSize=52&fontColor=ffffff&fontAlignY=36&desc=Data%20Analyst%20%E2%80%A2%20Business%20Analyst%20%E2%80%A2%20Curious%20Mind%20%E2%80%A2%20Problem%20Solver&descAlignY=58)
+![Header](https://capsule-render.vercel.app/api?type=egg&color=0:0B1354,100:5B21B6&height=200&section=header&text=Suraj%20Chavan&fontSize=52&fontColor=ffffff&fontAlignY=36&desc=Data%20Analyst%20%E2%80%A2%20Business%20Analyst%20%E2%80%A2%20Curious%20Mind%20%E2%80%A2%20Problem%20Solver&descAlignY=58)
 
-![Footer](https://capsule-render.vercel.app/api?type=rounded&color=0:311E0C,50:6D5A17,100:98B620&height=120&section=footer)
+![Footer](https://capsule-render.vercel.app/api?type=egg&color=0:0B1354,100:5B21B6&height=120&section=footer)
 
 <details><summary>Code</summary>
 
 ```markdown
-![Header](https://capsule-render.vercel.app/api?type=rounded&color=0:311E0C,50:6D5A17,100:98B620&height=200&section=header&text=Suraj%20Chavan&fontSize=52&fontColor=ffffff&fontAlignY=36&desc=Data%20Analyst%20%E2%80%A2%20Business%20Analyst%20%E2%80%A2%20Curious%20Mind%20%E2%80%A2%20Problem%20Solver&descAlignY=58)
+![Header](https://capsule-render.vercel.app/api?type=egg&color=0:0B1354,100:5B21B6&height=200&section=header&text=Suraj%20Chavan&fontSize=52&fontColor=ffffff&fontAlignY=36&desc=Data%20Analyst%20%E2%80%A2%20Business%20Analyst%20%E2%80%A2%20Curious%20Mind%20%E2%80%A2%20Problem%20Solver&descAlignY=58)
 
-![Footer](https://capsule-render.vercel.app/api?type=rounded&color=0:311E0C,50:6D5A17,100:98B620&height=120&section=footer)
+![Footer](https://capsule-render.vercel.app/api?type=egg&color=0:0B1354,100:5B21B6&height=120&section=footer)
 ```
 
 </details>
 
-## 6. Rectangle
+## 6. Egg, midnight to violet, mirrored
 
-![Header](https://capsule-render.vercel.app/api?type=rect&color=0:31220C,50:6D6517,100:86B620&height=200&section=header&text=Suraj%20Chavan&fontSize=52&fontColor=ffffff&fontAlignY=36&desc=Data%20Analyst%20%E2%80%A2%20Business%20Analyst%20%E2%80%A2%20Curious%20Mind%20%E2%80%A2%20Problem%20Solver&descAlignY=58)
+![Header](https://capsule-render.vercel.app/api?type=egg&reversal=true&color=0:0B1354,100:5B21B6&height=200&section=header&text=Suraj%20Chavan&fontSize=52&fontColor=ffffff&fontAlignY=36&desc=Data%20Analyst%20%E2%80%A2%20Business%20Analyst%20%E2%80%A2%20Curious%20Mind%20%E2%80%A2%20Problem%20Solver&descAlignY=58)
 
-![Footer](https://capsule-render.vercel.app/api?type=rect&color=0:31220C,50:6D6517,100:86B620&height=120&section=footer)
+![Footer](https://capsule-render.vercel.app/api?type=egg&reversal=true&color=0:0B1354,100:5B21B6&height=120&section=footer)
 
 <details><summary>Code</summary>
 
 ```markdown
-![Header](https://capsule-render.vercel.app/api?type=rect&color=0:31220C,50:6D6517,100:86B620&height=200&section=header&text=Suraj%20Chavan&fontSize=52&fontColor=ffffff&fontAlignY=36&desc=Data%20Analyst%20%E2%80%A2%20Business%20Analyst%20%E2%80%A2%20Curious%20Mind%20%E2%80%A2%20Problem%20Solver&descAlignY=58)
+![Header](https://capsule-render.vercel.app/api?type=egg&reversal=true&color=0:0B1354,100:5B21B6&height=200&section=header&text=Suraj%20Chavan&fontSize=52&fontColor=ffffff&fontAlignY=36&desc=Data%20Analyst%20%E2%80%A2%20Business%20Analyst%20%E2%80%A2%20Curious%20Mind%20%E2%80%A2%20Problem%20Solver&descAlignY=58)
 
-![Footer](https://capsule-render.vercel.app/api?type=rect&color=0:31220C,50:6D6517,100:86B620&height=120&section=footer)
+![Footer](https://capsule-render.vercel.app/api?type=egg&reversal=true&color=0:0B1354,100:5B21B6&height=120&section=footer)
 ```
 
 </details>
 
-## 7. Venom
+## 7. Shark, midnight to violet
 
-![Header](https://capsule-render.vercel.app/api?type=venom&color=0:31270C,50:6C6D17,100:74B620&height=200&section=header&text=Suraj%20Chavan&fontSize=52&fontColor=ffffff&fontAlignY=36&desc=Data%20Analyst%20%E2%80%A2%20Business%20Analyst%20%E2%80%A2%20Curious%20Mind%20%E2%80%A2%20Problem%20Solver&descAlignY=58)
+![Header](https://capsule-render.vercel.app/api?type=shark&color=0:0B1354,100:5B21B6&height=200&section=header&text=Suraj%20Chavan&fontSize=52&fontColor=ffffff&fontAlignY=36&desc=Data%20Analyst%20%E2%80%A2%20Business%20Analyst%20%E2%80%A2%20Curious%20Mind%20%E2%80%A2%20Problem%20Solver&descAlignY=58)
 
-![Footer](https://capsule-render.vercel.app/api?type=venom&color=0:31270C,50:6C6D17,100:74B620&height=120&section=footer)
+![Footer](https://capsule-render.vercel.app/api?type=shark&color=0:0B1354,100:5B21B6&height=120&section=footer)
 
 <details><summary>Code</summary>
 
 ```markdown
-![Header](https://capsule-render.vercel.app/api?type=venom&color=0:31270C,50:6C6D17,100:74B620&height=200&section=header&text=Suraj%20Chavan&fontSize=52&fontColor=ffffff&fontAlignY=36&desc=Data%20Analyst%20%E2%80%A2%20Business%20Analyst%20%E2%80%A2%20Curious%20Mind%20%E2%80%A2%20Problem%20Solver&descAlignY=58)
+![Header](https://capsule-render.vercel.app/api?type=shark&color=0:0B1354,100:5B21B6&height=200&section=header&text=Suraj%20Chavan&fontSize=52&fontColor=ffffff&fontAlignY=36&desc=Data%20Analyst%20%E2%80%A2%20Business%20Analyst%20%E2%80%A2%20Curious%20Mind%20%E2%80%A2%20Problem%20Solver&descAlignY=58)
 
-![Footer](https://capsule-render.vercel.app/api?type=venom&color=0:31270C,50:6C6D17,100:74B620&height=120&section=footer)
+![Footer](https://capsule-render.vercel.app/api?type=shark&color=0:0B1354,100:5B21B6&height=120&section=footer)
 ```
 
 </details>
 
-## 8. Waving
+## 8. Shark, midnight to violet, mirrored
 
-![Header](https://capsule-render.vercel.app/api?type=waving&reversal=true&color=0:312B0C,50:616D17,100:62B620&height=200&section=header&text=Suraj%20Chavan&fontSize=52&fontColor=ffffff&fontAlignY=36&desc=Data%20Analyst%20%E2%80%A2%20Business%20Analyst%20%E2%80%A2%20Curious%20Mind%20%E2%80%A2%20Problem%20Solver&descAlignY=58)
+![Header](https://capsule-render.vercel.app/api?type=shark&reversal=true&color=0:0B1354,100:5B21B6&height=200&section=header&text=Suraj%20Chavan&fontSize=52&fontColor=ffffff&fontAlignY=36&desc=Data%20Analyst%20%E2%80%A2%20Business%20Analyst%20%E2%80%A2%20Curious%20Mind%20%E2%80%A2%20Problem%20Solver&descAlignY=58)
 
-![Footer](https://capsule-render.vercel.app/api?type=waving&reversal=true&color=0:312B0C,50:616D17,100:62B620&height=120&section=footer)
+![Footer](https://capsule-render.vercel.app/api?type=shark&reversal=true&color=0:0B1354,100:5B21B6&height=120&section=footer)
 
 <details><summary>Code</summary>
 
 ```markdown
-![Header](https://capsule-render.vercel.app/api?type=waving&reversal=true&color=0:312B0C,50:616D17,100:62B620&height=200&section=header&text=Suraj%20Chavan&fontSize=52&fontColor=ffffff&fontAlignY=36&desc=Data%20Analyst%20%E2%80%A2%20Business%20Analyst%20%E2%80%A2%20Curious%20Mind%20%E2%80%A2%20Problem%20Solver&descAlignY=58)
+![Header](https://capsule-render.vercel.app/api?type=shark&reversal=true&color=0:0B1354,100:5B21B6&height=200&section=header&text=Suraj%20Chavan&fontSize=52&fontColor=ffffff&fontAlignY=36&desc=Data%20Analyst%20%E2%80%A2%20Business%20Analyst%20%E2%80%A2%20Curious%20Mind%20%E2%80%A2%20Problem%20Solver&descAlignY=58)
 
-![Footer](https://capsule-render.vercel.app/api?type=waving&reversal=true&color=0:312B0C,50:616D17,100:62B620&height=120&section=footer)
+![Footer](https://capsule-render.vercel.app/api?type=shark&reversal=true&color=0:0B1354,100:5B21B6&height=120&section=footer)
 ```
 
 </details>
 
-## 9. Wave
+## 9. Slice, midnight to violet
 
-![Header](https://capsule-render.vercel.app/api?type=wave&color=0:312F0C,50:576D17,100:50B620&height=200&section=header&text=Suraj%20Chavan&fontSize=52&fontColor=ffffff&fontAlignY=36&desc=Data%20Analyst%20%E2%80%A2%20Business%20Analyst%20%E2%80%A2%20Curious%20Mind%20%E2%80%A2%20Problem%20Solver&descAlignY=58)
+![Header](https://capsule-render.vercel.app/api?type=slice&color=0:0B1354,100:5B21B6&height=200&section=header&text=Suraj%20Chavan&fontSize=52&fontColor=ffffff&fontAlignY=36&desc=Data%20Analyst%20%E2%80%A2%20Business%20Analyst%20%E2%80%A2%20Curious%20Mind%20%E2%80%A2%20Problem%20Solver&descAlignY=58)
 
-![Footer](https://capsule-render.vercel.app/api?type=wave&color=0:312F0C,50:576D17,100:50B620&height=120&section=footer)
+![Footer](https://capsule-render.vercel.app/api?type=slice&color=0:0B1354,100:5B21B6&height=120&section=footer)
 
 <details><summary>Code</summary>
 
 ```markdown
-![Header](https://capsule-render.vercel.app/api?type=wave&color=0:312F0C,50:576D17,100:50B620&height=200&section=header&text=Suraj%20Chavan&fontSize=52&fontColor=ffffff&fontAlignY=36&desc=Data%20Analyst%20%E2%80%A2%20Business%20Analyst%20%E2%80%A2%20Curious%20Mind%20%E2%80%A2%20Problem%20Solver&descAlignY=58)
+![Header](https://capsule-render.vercel.app/api?type=slice&color=0:0B1354,100:5B21B6&height=200&section=header&text=Suraj%20Chavan&fontSize=52&fontColor=ffffff&fontAlignY=36&desc=Data%20Analyst%20%E2%80%A2%20Business%20Analyst%20%E2%80%A2%20Curious%20Mind%20%E2%80%A2%20Problem%20Solver&descAlignY=58)
 
-![Footer](https://capsule-render.vercel.app/api?type=wave&color=0:312F0C,50:576D17,100:50B620&height=120&section=footer)
+![Footer](https://capsule-render.vercel.app/api?type=slice&color=0:0B1354,100:5B21B6&height=120&section=footer)
 ```
 
 </details>
 
-## 10. Shark
+## 10. Slice, midnight to violet, mirrored
 
-![Header](https://capsule-render.vercel.app/api?type=shark&color=0:2E310C,50:4D6D17,100:3EB620&height=200&section=header&text=Suraj%20Chavan&fontSize=52&fontColor=ffffff&fontAlignY=36&desc=Data%20Analyst%20%E2%80%A2%20Business%20Analyst%20%E2%80%A2%20Curious%20Mind%20%E2%80%A2%20Problem%20Solver&descAlignY=58)
+![Header](https://capsule-render.vercel.app/api?type=slice&reversal=true&color=0:0B1354,100:5B21B6&height=200&section=header&text=Suraj%20Chavan&fontSize=52&fontColor=ffffff&fontAlignY=36&desc=Data%20Analyst%20%E2%80%A2%20Business%20Analyst%20%E2%80%A2%20Curious%20Mind%20%E2%80%A2%20Problem%20Solver&descAlignY=58)
 
-![Footer](https://capsule-render.vercel.app/api?type=shark&color=0:2E310C,50:4D6D17,100:3EB620&height=120&section=footer)
+![Footer](https://capsule-render.vercel.app/api?type=slice&reversal=true&color=0:0B1354,100:5B21B6&height=120&section=footer)
 
 <details><summary>Code</summary>
 
 ```markdown
-![Header](https://capsule-render.vercel.app/api?type=shark&color=0:2E310C,50:4D6D17,100:3EB620&height=200&section=header&text=Suraj%20Chavan&fontSize=52&fontColor=ffffff&fontAlignY=36&desc=Data%20Analyst%20%E2%80%A2%20Business%20Analyst%20%E2%80%A2%20Curious%20Mind%20%E2%80%A2%20Problem%20Solver&descAlignY=58)
+![Header](https://capsule-render.vercel.app/api?type=slice&reversal=true&color=0:0B1354,100:5B21B6&height=200&section=header&text=Suraj%20Chavan&fontSize=52&fontColor=ffffff&fontAlignY=36&desc=Data%20Analyst%20%E2%80%A2%20Business%20Analyst%20%E2%80%A2%20Curious%20Mind%20%E2%80%A2%20Problem%20Solver&descAlignY=58)
 
-![Footer](https://capsule-render.vercel.app/api?type=shark&color=0:2E310C,50:4D6D17,100:3EB620&height=120&section=footer)
+![Footer](https://capsule-render.vercel.app/api?type=slice&reversal=true&color=0:0B1354,100:5B21B6&height=120&section=footer)
 ```
 
 </details>
 
-## 11. Egg
+## 11. Soft, midnight to violet
 
-![Header](https://capsule-render.vercel.app/api?type=egg&color=0:2A310C,50:426D17,100:2CB620&height=200&section=header&text=Suraj%20Chavan&fontSize=52&fontColor=ffffff&fontAlignY=36&desc=Data%20Analyst%20%E2%80%A2%20Business%20Analyst%20%E2%80%A2%20Curious%20Mind%20%E2%80%A2%20Problem%20Solver&descAlignY=58)
+![Header](https://capsule-render.vercel.app/api?type=soft&color=0:0B1354,100:5B21B6&height=200&section=header&text=Suraj%20Chavan&fontSize=52&fontColor=ffffff&fontAlignY=36&desc=Data%20Analyst%20%E2%80%A2%20Business%20Analyst%20%E2%80%A2%20Curious%20Mind%20%E2%80%A2%20Problem%20Solver&descAlignY=58)
 
-![Footer](https://capsule-render.vercel.app/api?type=egg&color=0:2A310C,50:426D17,100:2CB620&height=120&section=footer)
+![Footer](https://capsule-render.vercel.app/api?type=soft&color=0:0B1354,100:5B21B6&height=120&section=footer)
 
 <details><summary>Code</summary>
 
 ```markdown
-![Header](https://capsule-render.vercel.app/api?type=egg&color=0:2A310C,50:426D17,100:2CB620&height=200&section=header&text=Suraj%20Chavan&fontSize=52&fontColor=ffffff&fontAlignY=36&desc=Data%20Analyst%20%E2%80%A2%20Business%20Analyst%20%E2%80%A2%20Curious%20Mind%20%E2%80%A2%20Problem%20Solver&descAlignY=58)
+![Header](https://capsule-render.vercel.app/api?type=soft&color=0:0B1354,100:5B21B6&height=200&section=header&text=Suraj%20Chavan&fontSize=52&fontColor=ffffff&fontAlignY=36&desc=Data%20Analyst%20%E2%80%A2%20Business%20Analyst%20%E2%80%A2%20Curious%20Mind%20%E2%80%A2%20Problem%20Solver&descAlignY=58)
 
-![Footer](https://capsule-render.vercel.app/api?type=egg&color=0:2A310C,50:426D17,100:2CB620&height=120&section=footer)
+![Footer](https://capsule-render.vercel.app/api?type=soft&color=0:0B1354,100:5B21B6&height=120&section=footer)
 ```
 
 </details>
 
-## 12. Slice
+## 12. Soft, midnight to violet, mirrored
 
-![Header](https://capsule-render.vercel.app/api?type=slice&color=0:25310C,50:386D17,100:20B626&height=200&section=header&text=Suraj%20Chavan&fontSize=52&fontColor=ffffff&fontAlignY=36&desc=Data%20Analyst%20%E2%80%A2%20Business%20Analyst%20%E2%80%A2%20Curious%20Mind%20%E2%80%A2%20Problem%20Solver&descAlignY=58)
+![Header](https://capsule-render.vercel.app/api?type=soft&reversal=true&color=0:0B1354,100:5B21B6&height=200&section=header&text=Suraj%20Chavan&fontSize=52&fontColor=ffffff&fontAlignY=36&desc=Data%20Analyst%20%E2%80%A2%20Business%20Analyst%20%E2%80%A2%20Curious%20Mind%20%E2%80%A2%20Problem%20Solver&descAlignY=58)
 
-![Footer](https://capsule-render.vercel.app/api?type=slice&color=0:25310C,50:386D17,100:20B626&height=120&section=footer)
+![Footer](https://capsule-render.vercel.app/api?type=soft&reversal=true&color=0:0B1354,100:5B21B6&height=120&section=footer)
 
 <details><summary>Code</summary>
 
 ```markdown
-![Header](https://capsule-render.vercel.app/api?type=slice&color=0:25310C,50:386D17,100:20B626&height=200&section=header&text=Suraj%20Chavan&fontSize=52&fontColor=ffffff&fontAlignY=36&desc=Data%20Analyst%20%E2%80%A2%20Business%20Analyst%20%E2%80%A2%20Curious%20Mind%20%E2%80%A2%20Problem%20Solver&descAlignY=58)
+![Header](https://capsule-render.vercel.app/api?type=soft&reversal=true&color=0:0B1354,100:5B21B6&height=200&section=header&text=Suraj%20Chavan&fontSize=52&fontColor=ffffff&fontAlignY=36&desc=Data%20Analyst%20%E2%80%A2%20Business%20Analyst%20%E2%80%A2%20Curious%20Mind%20%E2%80%A2%20Problem%20Solver&descAlignY=58)
 
-![Footer](https://capsule-render.vercel.app/api?type=slice&color=0:25310C,50:386D17,100:20B626&height=120&section=footer)
+![Footer](https://capsule-render.vercel.app/api?type=soft&reversal=true&color=0:0B1354,100:5B21B6&height=120&section=footer)
 ```
 
 </details>
 
-## 13. Slice mirrored
+## 13. Rounded, midnight to violet
 
-![Header](https://capsule-render.vercel.app/api?type=slice&reversal=true&color=0:21310C,50:2E6D17,100:20B638&height=200&section=header&text=Suraj%20Chavan&fontSize=52&fontColor=ffffff&fontAlignY=36&desc=Data%20Analyst%20%E2%80%A2%20Business%20Analyst%20%E2%80%A2%20Curious%20Mind%20%E2%80%A2%20Problem%20Solver&descAlignY=58)
+![Header](https://capsule-render.vercel.app/api?type=rounded&color=0:0B1354,100:5B21B6&height=200&section=header&text=Suraj%20Chavan&fontSize=52&fontColor=ffffff&fontAlignY=36&desc=Data%20Analyst%20%E2%80%A2%20Business%20Analyst%20%E2%80%A2%20Curious%20Mind%20%E2%80%A2%20Problem%20Solver&descAlignY=58)
 
-![Footer](https://capsule-render.vercel.app/api?type=slice&reversal=true&color=0:21310C,50:2E6D17,100:20B638&height=120&section=footer)
+![Footer](https://capsule-render.vercel.app/api?type=rounded&color=0:0B1354,100:5B21B6&height=120&section=footer)
 
 <details><summary>Code</summary>
 
 ```markdown
-![Header](https://capsule-render.vercel.app/api?type=slice&reversal=true&color=0:21310C,50:2E6D17,100:20B638&height=200&section=header&text=Suraj%20Chavan&fontSize=52&fontColor=ffffff&fontAlignY=36&desc=Data%20Analyst%20%E2%80%A2%20Business%20Analyst%20%E2%80%A2%20Curious%20Mind%20%E2%80%A2%20Problem%20Solver&descAlignY=58)
+![Header](https://capsule-render.vercel.app/api?type=rounded&color=0:0B1354,100:5B21B6&height=200&section=header&text=Suraj%20Chavan&fontSize=52&fontColor=ffffff&fontAlignY=36&desc=Data%20Analyst%20%E2%80%A2%20Business%20Analyst%20%E2%80%A2%20Curious%20Mind%20%E2%80%A2%20Problem%20Solver&descAlignY=58)
 
-![Footer](https://capsule-render.vercel.app/api?type=slice&reversal=true&color=0:21310C,50:2E6D17,100:20B638&height=120&section=footer)
+![Footer](https://capsule-render.vercel.app/api?type=rounded&color=0:0B1354,100:5B21B6&height=120&section=footer)
 ```
 
 </details>
 
-## 14. Soft
+## 14. Rounded, midnight to violet, mirrored
 
-![Header](https://capsule-render.vercel.app/api?type=soft&color=0:1C310C,50:236D17,100:20B64A&height=200&section=header&text=Suraj%20Chavan&fontSize=52&fontColor=ffffff&fontAlignY=36&desc=Data%20Analyst%20%E2%80%A2%20Business%20Analyst%20%E2%80%A2%20Curious%20Mind%20%E2%80%A2%20Problem%20Solver&descAlignY=58)
+![Header](https://capsule-render.vercel.app/api?type=rounded&reversal=true&color=0:0B1354,100:5B21B6&height=200&section=header&text=Suraj%20Chavan&fontSize=52&fontColor=ffffff&fontAlignY=36&desc=Data%20Analyst%20%E2%80%A2%20Business%20Analyst%20%E2%80%A2%20Curious%20Mind%20%E2%80%A2%20Problem%20Solver&descAlignY=58)
 
-![Footer](https://capsule-render.vercel.app/api?type=soft&color=0:1C310C,50:236D17,100:20B64A&height=120&section=footer)
+![Footer](https://capsule-render.vercel.app/api?type=rounded&reversal=true&color=0:0B1354,100:5B21B6&height=120&section=footer)
 
 <details><summary>Code</summary>
 
 ```markdown
-![Header](https://capsule-render.vercel.app/api?type=soft&color=0:1C310C,50:236D17,100:20B64A&height=200&section=header&text=Suraj%20Chavan&fontSize=52&fontColor=ffffff&fontAlignY=36&desc=Data%20Analyst%20%E2%80%A2%20Business%20Analyst%20%E2%80%A2%20Curious%20Mind%20%E2%80%A2%20Problem%20Solver&descAlignY=58)
+![Header](https://capsule-render.vercel.app/api?type=rounded&reversal=true&color=0:0B1354,100:5B21B6&height=200&section=header&text=Suraj%20Chavan&fontSize=52&fontColor=ffffff&fontAlignY=36&desc=Data%20Analyst%20%E2%80%A2%20Business%20Analyst%20%E2%80%A2%20Curious%20Mind%20%E2%80%A2%20Problem%20Solver&descAlignY=58)
 
-![Footer](https://capsule-render.vercel.app/api?type=soft&color=0:1C310C,50:236D17,100:20B64A&height=120&section=footer)
+![Footer](https://capsule-render.vercel.app/api?type=rounded&reversal=true&color=0:0B1354,100:5B21B6&height=120&section=footer)
 ```
 
 </details>
 
-## 15. Rounded
+## 15. Rect, midnight to violet
 
-![Header](https://capsule-render.vercel.app/api?type=rounded&color=0:18310C,50:196D17,100:20B65C&height=200&section=header&text=Suraj%20Chavan&fontSize=52&fontColor=ffffff&fontAlignY=36&desc=Data%20Analyst%20%E2%80%A2%20Business%20Analyst%20%E2%80%A2%20Curious%20Mind%20%E2%80%A2%20Problem%20Solver&descAlignY=58)
+![Header](https://capsule-render.vercel.app/api?type=rect&color=0:0B1354,100:5B21B6&height=200&section=header&text=Suraj%20Chavan&fontSize=52&fontColor=ffffff&fontAlignY=36&desc=Data%20Analyst%20%E2%80%A2%20Business%20Analyst%20%E2%80%A2%20Curious%20Mind%20%E2%80%A2%20Problem%20Solver&descAlignY=58)
 
-![Footer](https://capsule-render.vercel.app/api?type=rounded&color=0:18310C,50:196D17,100:20B65C&height=120&section=footer)
+![Footer](https://capsule-render.vercel.app/api?type=rect&color=0:0B1354,100:5B21B6&height=120&section=footer)
 
 <details><summary>Code</summary>
 
 ```markdown
-![Header](https://capsule-render.vercel.app/api?type=rounded&color=0:18310C,50:196D17,100:20B65C&height=200&section=header&text=Suraj%20Chavan&fontSize=52&fontColor=ffffff&fontAlignY=36&desc=Data%20Analyst%20%E2%80%A2%20Business%20Analyst%20%E2%80%A2%20Curious%20Mind%20%E2%80%A2%20Problem%20Solver&descAlignY=58)
+![Header](https://capsule-render.vercel.app/api?type=rect&color=0:0B1354,100:5B21B6&height=200&section=header&text=Suraj%20Chavan&fontSize=52&fontColor=ffffff&fontAlignY=36&desc=Data%20Analyst%20%E2%80%A2%20Business%20Analyst%20%E2%80%A2%20Curious%20Mind%20%E2%80%A2%20Problem%20Solver&descAlignY=58)
 
-![Footer](https://capsule-render.vercel.app/api?type=rounded&color=0:18310C,50:196D17,100:20B65C&height=120&section=footer)
+![Footer](https://capsule-render.vercel.app/api?type=rect&color=0:0B1354,100:5B21B6&height=120&section=footer)
 ```
 
 </details>
 
-## 16. Rectangle
+## 16. Rect, midnight to violet, mirrored
 
-![Header](https://capsule-render.vercel.app/api?type=rect&color=0:14310C,50:176D20,100:20B66E&height=200&section=header&text=Suraj%20Chavan&fontSize=52&fontColor=ffffff&fontAlignY=36&desc=Data%20Analyst%20%E2%80%A2%20Business%20Analyst%20%E2%80%A2%20Curious%20Mind%20%E2%80%A2%20Problem%20Solver&descAlignY=58)
+![Header](https://capsule-render.vercel.app/api?type=rect&reversal=true&color=0:0B1354,100:5B21B6&height=200&section=header&text=Suraj%20Chavan&fontSize=52&fontColor=ffffff&fontAlignY=36&desc=Data%20Analyst%20%E2%80%A2%20Business%20Analyst%20%E2%80%A2%20Curious%20Mind%20%E2%80%A2%20Problem%20Solver&descAlignY=58)
 
-![Footer](https://capsule-render.vercel.app/api?type=rect&color=0:14310C,50:176D20,100:20B66E&height=120&section=footer)
+![Footer](https://capsule-render.vercel.app/api?type=rect&reversal=true&color=0:0B1354,100:5B21B6&height=120&section=footer)
 
 <details><summary>Code</summary>
 
 ```markdown
-![Header](https://capsule-render.vercel.app/api?type=rect&color=0:14310C,50:176D20,100:20B66E&height=200&section=header&text=Suraj%20Chavan&fontSize=52&fontColor=ffffff&fontAlignY=36&desc=Data%20Analyst%20%E2%80%A2%20Business%20Analyst%20%E2%80%A2%20Curious%20Mind%20%E2%80%A2%20Problem%20Solver&descAlignY=58)
+![Header](https://capsule-render.vercel.app/api?type=rect&reversal=true&color=0:0B1354,100:5B21B6&height=200&section=header&text=Suraj%20Chavan&fontSize=52&fontColor=ffffff&fontAlignY=36&desc=Data%20Analyst%20%E2%80%A2%20Business%20Analyst%20%E2%80%A2%20Curious%20Mind%20%E2%80%A2%20Problem%20Solver&descAlignY=58)
 
-![Footer](https://capsule-render.vercel.app/api?type=rect&color=0:14310C,50:176D20,100:20B66E&height=120&section=footer)
+![Footer](https://capsule-render.vercel.app/api?type=rect&reversal=true&color=0:0B1354,100:5B21B6&height=120&section=footer)
 ```
 
 </details>
 
-## 17. Venom
+## 17. Cylinder, midnight to violet
 
-![Header](https://capsule-render.vercel.app/api?type=venom&color=0:0F310C,50:176D2A,100:20B680&height=200&section=header&text=Suraj%20Chavan&fontSize=52&fontColor=ffffff&fontAlignY=36&desc=Data%20Analyst%20%E2%80%A2%20Business%20Analyst%20%E2%80%A2%20Curious%20Mind%20%E2%80%A2%20Problem%20Solver&descAlignY=58)
+![Header](https://capsule-render.vercel.app/api?type=cylinder&color=0:0B1354,100:5B21B6&height=200&section=header&text=Suraj%20Chavan&fontSize=52&fontColor=ffffff&fontAlignY=36&desc=Data%20Analyst%20%E2%80%A2%20Business%20Analyst%20%E2%80%A2%20Curious%20Mind%20%E2%80%A2%20Problem%20Solver&descAlignY=58)
 
-![Footer](https://capsule-render.vercel.app/api?type=venom&color=0:0F310C,50:176D2A,100:20B680&height=120&section=footer)
+![Footer](https://capsule-render.vercel.app/api?type=cylinder&color=0:0B1354,100:5B21B6&height=120&section=footer)
 
 <details><summary>Code</summary>
 
 ```markdown
-![Header](https://capsule-render.vercel.app/api?type=venom&color=0:0F310C,50:176D2A,100:20B680&height=200&section=header&text=Suraj%20Chavan&fontSize=52&fontColor=ffffff&fontAlignY=36&desc=Data%20Analyst%20%E2%80%A2%20Business%20Analyst%20%E2%80%A2%20Curious%20Mind%20%E2%80%A2%20Problem%20Solver&descAlignY=58)
+![Header](https://capsule-render.vercel.app/api?type=cylinder&color=0:0B1354,100:5B21B6&height=200&section=header&text=Suraj%20Chavan&fontSize=52&fontColor=ffffff&fontAlignY=36&desc=Data%20Analyst%20%E2%80%A2%20Business%20Analyst%20%E2%80%A2%20Curious%20Mind%20%E2%80%A2%20Problem%20Solver&descAlignY=58)
 
-![Footer](https://capsule-render.vercel.app/api?type=venom&color=0:0F310C,50:176D2A,100:20B680&height=120&section=footer)
+![Footer](https://capsule-render.vercel.app/api?type=cylinder&color=0:0B1354,100:5B21B6&height=120&section=footer)
 ```
 
 </details>
 
-## 18. Waving
+## 18. Cylinder, midnight to violet, mirrored
 
-![Header](https://capsule-render.vercel.app/api?type=waving&reversal=true&color=0:0C310E,50:176D35,100:20B692&height=200&section=header&text=Suraj%20Chavan&fontSize=52&fontColor=ffffff&fontAlignY=36&desc=Data%20Analyst%20%E2%80%A2%20Business%20Analyst%20%E2%80%A2%20Curious%20Mind%20%E2%80%A2%20Problem%20Solver&descAlignY=58)
+![Header](https://capsule-render.vercel.app/api?type=cylinder&reversal=true&color=0:0B1354,100:5B21B6&height=200&section=header&text=Suraj%20Chavan&fontSize=52&fontColor=ffffff&fontAlignY=36&desc=Data%20Analyst%20%E2%80%A2%20Business%20Analyst%20%E2%80%A2%20Curious%20Mind%20%E2%80%A2%20Problem%20Solver&descAlignY=58)
 
-![Footer](https://capsule-render.vercel.app/api?type=waving&reversal=true&color=0:0C310E,50:176D35,100:20B692&height=120&section=footer)
+![Footer](https://capsule-render.vercel.app/api?type=cylinder&reversal=true&color=0:0B1354,100:5B21B6&height=120&section=footer)
 
 <details><summary>Code</summary>
 
 ```markdown
-![Header](https://capsule-render.vercel.app/api?type=waving&reversal=true&color=0:0C310E,50:176D35,100:20B692&height=200&section=header&text=Suraj%20Chavan&fontSize=52&fontColor=ffffff&fontAlignY=36&desc=Data%20Analyst%20%E2%80%A2%20Business%20Analyst%20%E2%80%A2%20Curious%20Mind%20%E2%80%A2%20Problem%20Solver&descAlignY=58)
+![Header](https://capsule-render.vercel.app/api?type=cylinder&reversal=true&color=0:0B1354,100:5B21B6&height=200&section=header&text=Suraj%20Chavan&fontSize=52&fontColor=ffffff&fontAlignY=36&desc=Data%20Analyst%20%E2%80%A2%20Business%20Analyst%20%E2%80%A2%20Curious%20Mind%20%E2%80%A2%20Problem%20Solver&descAlignY=58)
 
-![Footer](https://capsule-render.vercel.app/api?type=waving&reversal=true&color=0:0C310E,50:176D35,100:20B692&height=120&section=footer)
+![Footer](https://capsule-render.vercel.app/api?type=cylinder&reversal=true&color=0:0B1354,100:5B21B6&height=120&section=footer)
 ```
 
 </details>
 
-## 19. Wave
+## 19. Venom, midnight to violet
 
-![Header](https://capsule-render.vercel.app/api?type=wave&color=0:0C3112,50:176D3F,100:20B6A4&height=200&section=header&text=Suraj%20Chavan&fontSize=52&fontColor=ffffff&fontAlignY=36&desc=Data%20Analyst%20%E2%80%A2%20Business%20Analyst%20%E2%80%A2%20Curious%20Mind%20%E2%80%A2%20Problem%20Solver&descAlignY=58)
+![Header](https://capsule-render.vercel.app/api?type=venom&color=0:0B1354,100:5B21B6&height=200&section=header&text=Suraj%20Chavan&fontSize=52&fontColor=ffffff&fontAlignY=36&desc=Data%20Analyst%20%E2%80%A2%20Business%20Analyst%20%E2%80%A2%20Curious%20Mind%20%E2%80%A2%20Problem%20Solver&descAlignY=58)
 
-![Footer](https://capsule-render.vercel.app/api?type=wave&color=0:0C3112,50:176D3F,100:20B6A4&height=120&section=footer)
+![Footer](https://capsule-render.vercel.app/api?type=venom&color=0:0B1354,100:5B21B6&height=120&section=footer)
 
 <details><summary>Code</summary>
 
 ```markdown
-![Header](https://capsule-render.vercel.app/api?type=wave&color=0:0C3112,50:176D3F,100:20B6A4&height=200&section=header&text=Suraj%20Chavan&fontSize=52&fontColor=ffffff&fontAlignY=36&desc=Data%20Analyst%20%E2%80%A2%20Business%20Analyst%20%E2%80%A2%20Curious%20Mind%20%E2%80%A2%20Problem%20Solver&descAlignY=58)
+![Header](https://capsule-render.vercel.app/api?type=venom&color=0:0B1354,100:5B21B6&height=200&section=header&text=Suraj%20Chavan&fontSize=52&fontColor=ffffff&fontAlignY=36&desc=Data%20Analyst%20%E2%80%A2%20Business%20Analyst%20%E2%80%A2%20Curious%20Mind%20%E2%80%A2%20Problem%20Solver&descAlignY=58)
 
-![Footer](https://capsule-render.vercel.app/api?type=wave&color=0:0C3112,50:176D3F,100:20B6A4&height=120&section=footer)
+![Footer](https://capsule-render.vercel.app/api?type=venom&color=0:0B1354,100:5B21B6&height=120&section=footer)
 ```
 
 </details>
 
-## 20. Shark
+## 20. Venom, midnight to violet, mirrored
 
-![Header](https://capsule-render.vercel.app/api?type=shark&color=0:0C3117,50:176D49,100:20B6B6&height=200&section=header&text=Suraj%20Chavan&fontSize=52&fontColor=ffffff&fontAlignY=36&desc=Data%20Analyst%20%E2%80%A2%20Business%20Analyst%20%E2%80%A2%20Curious%20Mind%20%E2%80%A2%20Problem%20Solver&descAlignY=58)
+![Header](https://capsule-render.vercel.app/api?type=venom&reversal=true&color=0:0B1354,100:5B21B6&height=200&section=header&text=Suraj%20Chavan&fontSize=52&fontColor=ffffff&fontAlignY=36&desc=Data%20Analyst%20%E2%80%A2%20Business%20Analyst%20%E2%80%A2%20Curious%20Mind%20%E2%80%A2%20Problem%20Solver&descAlignY=58)
 
-![Footer](https://capsule-render.vercel.app/api?type=shark&color=0:0C3117,50:176D49,100:20B6B6&height=120&section=footer)
+![Footer](https://capsule-render.vercel.app/api?type=venom&reversal=true&color=0:0B1354,100:5B21B6&height=120&section=footer)
 
 <details><summary>Code</summary>
 
 ```markdown
-![Header](https://capsule-render.vercel.app/api?type=shark&color=0:0C3117,50:176D49,100:20B6B6&height=200&section=header&text=Suraj%20Chavan&fontSize=52&fontColor=ffffff&fontAlignY=36&desc=Data%20Analyst%20%E2%80%A2%20Business%20Analyst%20%E2%80%A2%20Curious%20Mind%20%E2%80%A2%20Problem%20Solver&descAlignY=58)
+![Header](https://capsule-render.vercel.app/api?type=venom&reversal=true&color=0:0B1354,100:5B21B6&height=200&section=header&text=Suraj%20Chavan&fontSize=52&fontColor=ffffff&fontAlignY=36&desc=Data%20Analyst%20%E2%80%A2%20Business%20Analyst%20%E2%80%A2%20Curious%20Mind%20%E2%80%A2%20Problem%20Solver&descAlignY=58)
 
-![Footer](https://capsule-render.vercel.app/api?type=shark&color=0:0C3117,50:176D49,100:20B6B6&height=120&section=footer)
+![Footer](https://capsule-render.vercel.app/api?type=venom&reversal=true&color=0:0B1354,100:5B21B6&height=120&section=footer)
 ```
 
 </details>
 
-## 21. Egg
+## 21. Waving, violet to midnight
 
-![Header](https://capsule-render.vercel.app/api?type=egg&color=0:0C311B,50:176D54,100:20A4B6&height=200&section=header&text=Suraj%20Chavan&fontSize=52&fontColor=ffffff&fontAlignY=36&desc=Data%20Analyst%20%E2%80%A2%20Business%20Analyst%20%E2%80%A2%20Curious%20Mind%20%E2%80%A2%20Problem%20Solver&descAlignY=58)
+![Header](https://capsule-render.vercel.app/api?type=waving&color=0:5B21B6,100:0B1354&height=200&section=header&text=Suraj%20Chavan&fontSize=52&fontColor=ffffff&fontAlignY=36&desc=Data%20Analyst%20%E2%80%A2%20Business%20Analyst%20%E2%80%A2%20Curious%20Mind%20%E2%80%A2%20Problem%20Solver&descAlignY=58)
 
-![Footer](https://capsule-render.vercel.app/api?type=egg&color=0:0C311B,50:176D54,100:20A4B6&height=120&section=footer)
+![Footer](https://capsule-render.vercel.app/api?type=waving&color=0:5B21B6,100:0B1354&height=120&section=footer)
 
 <details><summary>Code</summary>
 
 ```markdown
-![Header](https://capsule-render.vercel.app/api?type=egg&color=0:0C311B,50:176D54,100:20A4B6&height=200&section=header&text=Suraj%20Chavan&fontSize=52&fontColor=ffffff&fontAlignY=36&desc=Data%20Analyst%20%E2%80%A2%20Business%20Analyst%20%E2%80%A2%20Curious%20Mind%20%E2%80%A2%20Problem%20Solver&descAlignY=58)
+![Header](https://capsule-render.vercel.app/api?type=waving&color=0:5B21B6,100:0B1354&height=200&section=header&text=Suraj%20Chavan&fontSize=52&fontColor=ffffff&fontAlignY=36&desc=Data%20Analyst%20%E2%80%A2%20Business%20Analyst%20%E2%80%A2%20Curious%20Mind%20%E2%80%A2%20Problem%20Solver&descAlignY=58)
 
-![Footer](https://capsule-render.vercel.app/api?type=egg&color=0:0C311B,50:176D54,100:20A4B6&height=120&section=footer)
+![Footer](https://capsule-render.vercel.app/api?type=waving&color=0:5B21B6,100:0B1354&height=120&section=footer)
 ```
 
 </details>
 
-## 22. Slice
+## 22. Waving, violet to midnight, mirrored
 
-![Header](https://capsule-render.vercel.app/api?type=slice&color=0:0C311F,50:176D5E,100:2092B6&height=200&section=header&text=Suraj%20Chavan&fontSize=52&fontColor=ffffff&fontAlignY=36&desc=Data%20Analyst%20%E2%80%A2%20Business%20Analyst%20%E2%80%A2%20Curious%20Mind%20%E2%80%A2%20Problem%20Solver&descAlignY=58)
+![Header](https://capsule-render.vercel.app/api?type=waving&reversal=true&color=0:5B21B6,100:0B1354&height=200&section=header&text=Suraj%20Chavan&fontSize=52&fontColor=ffffff&fontAlignY=36&desc=Data%20Analyst%20%E2%80%A2%20Business%20Analyst%20%E2%80%A2%20Curious%20Mind%20%E2%80%A2%20Problem%20Solver&descAlignY=58)
 
-![Footer](https://capsule-render.vercel.app/api?type=slice&color=0:0C311F,50:176D5E,100:2092B6&height=120&section=footer)
+![Footer](https://capsule-render.vercel.app/api?type=waving&reversal=true&color=0:5B21B6,100:0B1354&height=120&section=footer)
 
 <details><summary>Code</summary>
 
 ```markdown
-![Header](https://capsule-render.vercel.app/api?type=slice&color=0:0C311F,50:176D5E,100:2092B6&height=200&section=header&text=Suraj%20Chavan&fontSize=52&fontColor=ffffff&fontAlignY=36&desc=Data%20Analyst%20%E2%80%A2%20Business%20Analyst%20%E2%80%A2%20Curious%20Mind%20%E2%80%A2%20Problem%20Solver&descAlignY=58)
+![Header](https://capsule-render.vercel.app/api?type=waving&reversal=true&color=0:5B21B6,100:0B1354&height=200&section=header&text=Suraj%20Chavan&fontSize=52&fontColor=ffffff&fontAlignY=36&desc=Data%20Analyst%20%E2%80%A2%20Business%20Analyst%20%E2%80%A2%20Curious%20Mind%20%E2%80%A2%20Problem%20Solver&descAlignY=58)
 
-![Footer](https://capsule-render.vercel.app/api?type=slice&color=0:0C311F,50:176D5E,100:2092B6&height=120&section=footer)
+![Footer](https://capsule-render.vercel.app/api?type=waving&reversal=true&color=0:5B21B6,100:0B1354&height=120&section=footer)
 ```
 
 </details>
 
-## 23. Slice mirrored
+## 23. Wave, violet to midnight
 
-![Header](https://capsule-render.vercel.app/api?type=slice&reversal=true&color=0:0C3124,50:176D68,100:2080B6&height=200&section=header&text=Suraj%20Chavan&fontSize=52&fontColor=ffffff&fontAlignY=36&desc=Data%20Analyst%20%E2%80%A2%20Business%20Analyst%20%E2%80%A2%20Curious%20Mind%20%E2%80%A2%20Problem%20Solver&descAlignY=58)
+![Header](https://capsule-render.vercel.app/api?type=wave&color=0:5B21B6,100:0B1354&height=200&section=header&text=Suraj%20Chavan&fontSize=52&fontColor=ffffff&fontAlignY=36&desc=Data%20Analyst%20%E2%80%A2%20Business%20Analyst%20%E2%80%A2%20Curious%20Mind%20%E2%80%A2%20Problem%20Solver&descAlignY=58)
 
-![Footer](https://capsule-render.vercel.app/api?type=slice&reversal=true&color=0:0C3124,50:176D68,100:2080B6&height=120&section=footer)
+![Footer](https://capsule-render.vercel.app/api?type=wave&color=0:5B21B6,100:0B1354&height=120&section=footer)
 
 <details><summary>Code</summary>
 
 ```markdown
-![Header](https://capsule-render.vercel.app/api?type=slice&reversal=true&color=0:0C3124,50:176D68,100:2080B6&height=200&section=header&text=Suraj%20Chavan&fontSize=52&fontColor=ffffff&fontAlignY=36&desc=Data%20Analyst%20%E2%80%A2%20Business%20Analyst%20%E2%80%A2%20Curious%20Mind%20%E2%80%A2%20Problem%20Solver&descAlignY=58)
+![Header](https://capsule-render.vercel.app/api?type=wave&color=0:5B21B6,100:0B1354&height=200&section=header&text=Suraj%20Chavan&fontSize=52&fontColor=ffffff&fontAlignY=36&desc=Data%20Analyst%20%E2%80%A2%20Business%20Analyst%20%E2%80%A2%20Curious%20Mind%20%E2%80%A2%20Problem%20Solver&descAlignY=58)
 
-![Footer](https://capsule-render.vercel.app/api?type=slice&reversal=true&color=0:0C3124,50:176D68,100:2080B6&height=120&section=footer)
+![Footer](https://capsule-render.vercel.app/api?type=wave&color=0:5B21B6,100:0B1354&height=120&section=footer)
 ```
 
 </details>
 
-## 24. Soft
+## 24. Wave, violet to midnight, mirrored
 
-![Header](https://capsule-render.vercel.app/api?type=soft&color=0:0C3128,50:17686D,100:206EB6&height=200&section=header&text=Suraj%20Chavan&fontSize=52&fontColor=ffffff&fontAlignY=36&desc=Data%20Analyst%20%E2%80%A2%20Business%20Analyst%20%E2%80%A2%20Curious%20Mind%20%E2%80%A2%20Problem%20Solver&descAlignY=58)
+![Header](https://capsule-render.vercel.app/api?type=wave&reversal=true&color=0:5B21B6,100:0B1354&height=200&section=header&text=Suraj%20Chavan&fontSize=52&fontColor=ffffff&fontAlignY=36&desc=Data%20Analyst%20%E2%80%A2%20Business%20Analyst%20%E2%80%A2%20Curious%20Mind%20%E2%80%A2%20Problem%20Solver&descAlignY=58)
 
-![Footer](https://capsule-render.vercel.app/api?type=soft&color=0:0C3128,50:17686D,100:206EB6&height=120&section=footer)
+![Footer](https://capsule-render.vercel.app/api?type=wave&reversal=true&color=0:5B21B6,100:0B1354&height=120&section=footer)
 
 <details><summary>Code</summary>
 
 ```markdown
-![Header](https://capsule-render.vercel.app/api?type=soft&color=0:0C3128,50:17686D,100:206EB6&height=200&section=header&text=Suraj%20Chavan&fontSize=52&fontColor=ffffff&fontAlignY=36&desc=Data%20Analyst%20%E2%80%A2%20Business%20Analyst%20%E2%80%A2%20Curious%20Mind%20%E2%80%A2%20Problem%20Solver&descAlignY=58)
+![Header](https://capsule-render.vercel.app/api?type=wave&reversal=true&color=0:5B21B6,100:0B1354&height=200&section=header&text=Suraj%20Chavan&fontSize=52&fontColor=ffffff&fontAlignY=36&desc=Data%20Analyst%20%E2%80%A2%20Business%20Analyst%20%E2%80%A2%20Curious%20Mind%20%E2%80%A2%20Problem%20Solver&descAlignY=58)
 
-![Footer](https://capsule-render.vercel.app/api?type=soft&color=0:0C3128,50:17686D,100:206EB6&height=120&section=footer)
+![Footer](https://capsule-render.vercel.app/api?type=wave&reversal=true&color=0:5B21B6,100:0B1354&height=120&section=footer)
 ```
 
 </details>
 
-## 25. Rounded
+## 25. Egg, violet to midnight
 
-![Header](https://capsule-render.vercel.app/api?type=rounded&color=0:0C312D,50:175E6D,100:205CB6&height=200&section=header&text=Suraj%20Chavan&fontSize=52&fontColor=ffffff&fontAlignY=36&desc=Data%20Analyst%20%E2%80%A2%20Business%20Analyst%20%E2%80%A2%20Curious%20Mind%20%E2%80%A2%20Problem%20Solver&descAlignY=58)
+![Header](https://capsule-render.vercel.app/api?type=egg&color=0:5B21B6,100:0B1354&height=200&section=header&text=Suraj%20Chavan&fontSize=52&fontColor=ffffff&fontAlignY=36&desc=Data%20Analyst%20%E2%80%A2%20Business%20Analyst%20%E2%80%A2%20Curious%20Mind%20%E2%80%A2%20Problem%20Solver&descAlignY=58)
 
-![Footer](https://capsule-render.vercel.app/api?type=rounded&color=0:0C312D,50:175E6D,100:205CB6&height=120&section=footer)
+![Footer](https://capsule-render.vercel.app/api?type=egg&color=0:5B21B6,100:0B1354&height=120&section=footer)
 
 <details><summary>Code</summary>
 
 ```markdown
-![Header](https://capsule-render.vercel.app/api?type=rounded&color=0:0C312D,50:175E6D,100:205CB6&height=200&section=header&text=Suraj%20Chavan&fontSize=52&fontColor=ffffff&fontAlignY=36&desc=Data%20Analyst%20%E2%80%A2%20Business%20Analyst%20%E2%80%A2%20Curious%20Mind%20%E2%80%A2%20Problem%20Solver&descAlignY=58)
+![Header](https://capsule-render.vercel.app/api?type=egg&color=0:5B21B6,100:0B1354&height=200&section=header&text=Suraj%20Chavan&fontSize=52&fontColor=ffffff&fontAlignY=36&desc=Data%20Analyst%20%E2%80%A2%20Business%20Analyst%20%E2%80%A2%20Curious%20Mind%20%E2%80%A2%20Problem%20Solver&descAlignY=58)
 
-![Footer](https://capsule-render.vercel.app/api?type=rounded&color=0:0C312D,50:175E6D,100:205CB6&height=120&section=footer)
+![Footer](https://capsule-render.vercel.app/api?type=egg&color=0:5B21B6,100:0B1354&height=120&section=footer)
 ```
 
 </details>
 
-## 26. Rectangle
+## 26. Egg, violet to midnight, mirrored
 
-![Header](https://capsule-render.vercel.app/api?type=rect&color=0:0C3131,50:17546D,100:204AB6&height=200&section=header&text=Suraj%20Chavan&fontSize=52&fontColor=ffffff&fontAlignY=36&desc=Data%20Analyst%20%E2%80%A2%20Business%20Analyst%20%E2%80%A2%20Curious%20Mind%20%E2%80%A2%20Problem%20Solver&descAlignY=58)
+![Header](https://capsule-render.vercel.app/api?type=egg&reversal=true&color=0:5B21B6,100:0B1354&height=200&section=header&text=Suraj%20Chavan&fontSize=52&fontColor=ffffff&fontAlignY=36&desc=Data%20Analyst%20%E2%80%A2%20Business%20Analyst%20%E2%80%A2%20Curious%20Mind%20%E2%80%A2%20Problem%20Solver&descAlignY=58)
 
-![Footer](https://capsule-render.vercel.app/api?type=rect&color=0:0C3131,50:17546D,100:204AB6&height=120&section=footer)
+![Footer](https://capsule-render.vercel.app/api?type=egg&reversal=true&color=0:5B21B6,100:0B1354&height=120&section=footer)
 
 <details><summary>Code</summary>
 
 ```markdown
-![Header](https://capsule-render.vercel.app/api?type=rect&color=0:0C3131,50:17546D,100:204AB6&height=200&section=header&text=Suraj%20Chavan&fontSize=52&fontColor=ffffff&fontAlignY=36&desc=Data%20Analyst%20%E2%80%A2%20Business%20Analyst%20%E2%80%A2%20Curious%20Mind%20%E2%80%A2%20Problem%20Solver&descAlignY=58)
+![Header](https://capsule-render.vercel.app/api?type=egg&reversal=true&color=0:5B21B6,100:0B1354&height=200&section=header&text=Suraj%20Chavan&fontSize=52&fontColor=ffffff&fontAlignY=36&desc=Data%20Analyst%20%E2%80%A2%20Business%20Analyst%20%E2%80%A2%20Curious%20Mind%20%E2%80%A2%20Problem%20Solver&descAlignY=58)
 
-![Footer](https://capsule-render.vercel.app/api?type=rect&color=0:0C3131,50:17546D,100:204AB6&height=120&section=footer)
+![Footer](https://capsule-render.vercel.app/api?type=egg&reversal=true&color=0:5B21B6,100:0B1354&height=120&section=footer)
 ```
 
 </details>
 
-## 27. Venom
+## 27. Shark, violet to midnight
 
-![Header](https://capsule-render.vercel.app/api?type=venom&color=0:0C2D31,50:17496D,100:2038B6&height=200&section=header&text=Suraj%20Chavan&fontSize=52&fontColor=ffffff&fontAlignY=36&desc=Data%20Analyst%20%E2%80%A2%20Business%20Analyst%20%E2%80%A2%20Curious%20Mind%20%E2%80%A2%20Problem%20Solver&descAlignY=58)
+![Header](https://capsule-render.vercel.app/api?type=shark&color=0:5B21B6,100:0B1354&height=200&section=header&text=Suraj%20Chavan&fontSize=52&fontColor=ffffff&fontAlignY=36&desc=Data%20Analyst%20%E2%80%A2%20Business%20Analyst%20%E2%80%A2%20Curious%20Mind%20%E2%80%A2%20Problem%20Solver&descAlignY=58)
 
-![Footer](https://capsule-render.vercel.app/api?type=venom&color=0:0C2D31,50:17496D,100:2038B6&height=120&section=footer)
+![Footer](https://capsule-render.vercel.app/api?type=shark&color=0:5B21B6,100:0B1354&height=120&section=footer)
 
 <details><summary>Code</summary>
 
 ```markdown
-![Header](https://capsule-render.vercel.app/api?type=venom&color=0:0C2D31,50:17496D,100:2038B6&height=200&section=header&text=Suraj%20Chavan&fontSize=52&fontColor=ffffff&fontAlignY=36&desc=Data%20Analyst%20%E2%80%A2%20Business%20Analyst%20%E2%80%A2%20Curious%20Mind%20%E2%80%A2%20Problem%20Solver&descAlignY=58)
+![Header](https://capsule-render.vercel.app/api?type=shark&color=0:5B21B6,100:0B1354&height=200&section=header&text=Suraj%20Chavan&fontSize=52&fontColor=ffffff&fontAlignY=36&desc=Data%20Analyst%20%E2%80%A2%20Business%20Analyst%20%E2%80%A2%20Curious%20Mind%20%E2%80%A2%20Problem%20Solver&descAlignY=58)
 
-![Footer](https://capsule-render.vercel.app/api?type=venom&color=0:0C2D31,50:17496D,100:2038B6&height=120&section=footer)
+![Footer](https://capsule-render.vercel.app/api?type=shark&color=0:5B21B6,100:0B1354&height=120&section=footer)
 ```
 
 </details>
 
-## 28. Waving
+## 28. Shark, violet to midnight, mirrored
 
-![Header](https://capsule-render.vercel.app/api?type=waving&reversal=true&color=0:0C2831,50:173F6D,100:2026B6&height=200&section=header&text=Suraj%20Chavan&fontSize=52&fontColor=ffffff&fontAlignY=36&desc=Data%20Analyst%20%E2%80%A2%20Business%20Analyst%20%E2%80%A2%20Curious%20Mind%20%E2%80%A2%20Problem%20Solver&descAlignY=58)
+![Header](https://capsule-render.vercel.app/api?type=shark&reversal=true&color=0:5B21B6,100:0B1354&height=200&section=header&text=Suraj%20Chavan&fontSize=52&fontColor=ffffff&fontAlignY=36&desc=Data%20Analyst%20%E2%80%A2%20Business%20Analyst%20%E2%80%A2%20Curious%20Mind%20%E2%80%A2%20Problem%20Solver&descAlignY=58)
 
-![Footer](https://capsule-render.vercel.app/api?type=waving&reversal=true&color=0:0C2831,50:173F6D,100:2026B6&height=120&section=footer)
+![Footer](https://capsule-render.vercel.app/api?type=shark&reversal=true&color=0:5B21B6,100:0B1354&height=120&section=footer)
 
 <details><summary>Code</summary>
 
 ```markdown
-![Header](https://capsule-render.vercel.app/api?type=waving&reversal=true&color=0:0C2831,50:173F6D,100:2026B6&height=200&section=header&text=Suraj%20Chavan&fontSize=52&fontColor=ffffff&fontAlignY=36&desc=Data%20Analyst%20%E2%80%A2%20Business%20Analyst%20%E2%80%A2%20Curious%20Mind%20%E2%80%A2%20Problem%20Solver&descAlignY=58)
+![Header](https://capsule-render.vercel.app/api?type=shark&reversal=true&color=0:5B21B6,100:0B1354&height=200&section=header&text=Suraj%20Chavan&fontSize=52&fontColor=ffffff&fontAlignY=36&desc=Data%20Analyst%20%E2%80%A2%20Business%20Analyst%20%E2%80%A2%20Curious%20Mind%20%E2%80%A2%20Problem%20Solver&descAlignY=58)
 
-![Footer](https://capsule-render.vercel.app/api?type=waving&reversal=true&color=0:0C2831,50:173F6D,100:2026B6&height=120&section=footer)
+![Footer](https://capsule-render.vercel.app/api?type=shark&reversal=true&color=0:5B21B6,100:0B1354&height=120&section=footer)
 ```
 
 </details>
 
-## 29. Wave
+## 29. Slice, violet to midnight
 
-![Header](https://capsule-render.vercel.app/api?type=wave&color=0:0C2431,50:17356D,100:2C20B6&height=200&section=header&text=Suraj%20Chavan&fontSize=52&fontColor=ffffff&fontAlignY=36&desc=Data%20Analyst%20%E2%80%A2%20Business%20Analyst%20%E2%80%A2%20Curious%20Mind%20%E2%80%A2%20Problem%20Solver&descAlignY=58)
+![Header](https://capsule-render.vercel.app/api?type=slice&color=0:5B21B6,100:0B1354&height=200&section=header&text=Suraj%20Chavan&fontSize=52&fontColor=ffffff&fontAlignY=36&desc=Data%20Analyst%20%E2%80%A2%20Business%20Analyst%20%E2%80%A2%20Curious%20Mind%20%E2%80%A2%20Problem%20Solver&descAlignY=58)
 
-![Footer](https://capsule-render.vercel.app/api?type=wave&color=0:0C2431,50:17356D,100:2C20B6&height=120&section=footer)
+![Footer](https://capsule-render.vercel.app/api?type=slice&color=0:5B21B6,100:0B1354&height=120&section=footer)
 
 <details><summary>Code</summary>
 
 ```markdown
-![Header](https://capsule-render.vercel.app/api?type=wave&color=0:0C2431,50:17356D,100:2C20B6&height=200&section=header&text=Suraj%20Chavan&fontSize=52&fontColor=ffffff&fontAlignY=36&desc=Data%20Analyst%20%E2%80%A2%20Business%20Analyst%20%E2%80%A2%20Curious%20Mind%20%E2%80%A2%20Problem%20Solver&descAlignY=58)
+![Header](https://capsule-render.vercel.app/api?type=slice&color=0:5B21B6,100:0B1354&height=200&section=header&text=Suraj%20Chavan&fontSize=52&fontColor=ffffff&fontAlignY=36&desc=Data%20Analyst%20%E2%80%A2%20Business%20Analyst%20%E2%80%A2%20Curious%20Mind%20%E2%80%A2%20Problem%20Solver&descAlignY=58)
 
-![Footer](https://capsule-render.vercel.app/api?type=wave&color=0:0C2431,50:17356D,100:2C20B6&height=120&section=footer)
+![Footer](https://capsule-render.vercel.app/api?type=slice&color=0:5B21B6,100:0B1354&height=120&section=footer)
 ```
 
 </details>
 
-## 30. Shark
+## 30. Slice, violet to midnight, mirrored
 
-![Header](https://capsule-render.vercel.app/api?type=shark&color=0:0C1F31,50:172A6D,100:3E20B6&height=200&section=header&text=Suraj%20Chavan&fontSize=52&fontColor=ffffff&fontAlignY=36&desc=Data%20Analyst%20%E2%80%A2%20Business%20Analyst%20%E2%80%A2%20Curious%20Mind%20%E2%80%A2%20Problem%20Solver&descAlignY=58)
+![Header](https://capsule-render.vercel.app/api?type=slice&reversal=true&color=0:5B21B6,100:0B1354&height=200&section=header&text=Suraj%20Chavan&fontSize=52&fontColor=ffffff&fontAlignY=36&desc=Data%20Analyst%20%E2%80%A2%20Business%20Analyst%20%E2%80%A2%20Curious%20Mind%20%E2%80%A2%20Problem%20Solver&descAlignY=58)
 
-![Footer](https://capsule-render.vercel.app/api?type=shark&color=0:0C1F31,50:172A6D,100:3E20B6&height=120&section=footer)
+![Footer](https://capsule-render.vercel.app/api?type=slice&reversal=true&color=0:5B21B6,100:0B1354&height=120&section=footer)
 
 <details><summary>Code</summary>
 
 ```markdown
-![Header](https://capsule-render.vercel.app/api?type=shark&color=0:0C1F31,50:172A6D,100:3E20B6&height=200&section=header&text=Suraj%20Chavan&fontSize=52&fontColor=ffffff&fontAlignY=36&desc=Data%20Analyst%20%E2%80%A2%20Business%20Analyst%20%E2%80%A2%20Curious%20Mind%20%E2%80%A2%20Problem%20Solver&descAlignY=58)
+![Header](https://capsule-render.vercel.app/api?type=slice&reversal=true&color=0:5B21B6,100:0B1354&height=200&section=header&text=Suraj%20Chavan&fontSize=52&fontColor=ffffff&fontAlignY=36&desc=Data%20Analyst%20%E2%80%A2%20Business%20Analyst%20%E2%80%A2%20Curious%20Mind%20%E2%80%A2%20Problem%20Solver&descAlignY=58)
 
-![Footer](https://capsule-render.vercel.app/api?type=shark&color=0:0C1F31,50:172A6D,100:3E20B6&height=120&section=footer)
+![Footer](https://capsule-render.vercel.app/api?type=slice&reversal=true&color=0:5B21B6,100:0B1354&height=120&section=footer)
 ```
 
 </details>
 
-## 31. Egg
+## 31. Soft, violet to midnight
 
-![Header](https://capsule-render.vercel.app/api?type=egg&color=0:0C1B31,50:17206D,100:5020B6&height=200&section=header&text=Suraj%20Chavan&fontSize=52&fontColor=ffffff&fontAlignY=36&desc=Data%20Analyst%20%E2%80%A2%20Business%20Analyst%20%E2%80%A2%20Curious%20Mind%20%E2%80%A2%20Problem%20Solver&descAlignY=58)
+![Header](https://capsule-render.vercel.app/api?type=soft&color=0:5B21B6,100:0B1354&height=200&section=header&text=Suraj%20Chavan&fontSize=52&fontColor=ffffff&fontAlignY=36&desc=Data%20Analyst%20%E2%80%A2%20Business%20Analyst%20%E2%80%A2%20Curious%20Mind%20%E2%80%A2%20Problem%20Solver&descAlignY=58)
 
-![Footer](https://capsule-render.vercel.app/api?type=egg&color=0:0C1B31,50:17206D,100:5020B6&height=120&section=footer)
+![Footer](https://capsule-render.vercel.app/api?type=soft&color=0:5B21B6,100:0B1354&height=120&section=footer)
 
 <details><summary>Code</summary>
 
 ```markdown
-![Header](https://capsule-render.vercel.app/api?type=egg&color=0:0C1B31,50:17206D,100:5020B6&height=200&section=header&text=Suraj%20Chavan&fontSize=52&fontColor=ffffff&fontAlignY=36&desc=Data%20Analyst%20%E2%80%A2%20Business%20Analyst%20%E2%80%A2%20Curious%20Mind%20%E2%80%A2%20Problem%20Solver&descAlignY=58)
+![Header](https://capsule-render.vercel.app/api?type=soft&color=0:5B21B6,100:0B1354&height=200&section=header&text=Suraj%20Chavan&fontSize=52&fontColor=ffffff&fontAlignY=36&desc=Data%20Analyst%20%E2%80%A2%20Business%20Analyst%20%E2%80%A2%20Curious%20Mind%20%E2%80%A2%20Problem%20Solver&descAlignY=58)
 
-![Footer](https://capsule-render.vercel.app/api?type=egg&color=0:0C1B31,50:17206D,100:5020B6&height=120&section=footer)
+![Footer](https://capsule-render.vercel.app/api?type=soft&color=0:5B21B6,100:0B1354&height=120&section=footer)
 ```
 
 </details>
 
-## 32. Slice
+## 32. Soft, violet to midnight, mirrored
 
-![Header](https://capsule-render.vercel.app/api?type=slice&color=0:0C1731,50:19176D,100:6220B6&height=200&section=header&text=Suraj%20Chavan&fontSize=52&fontColor=ffffff&fontAlignY=36&desc=Data%20Analyst%20%E2%80%A2%20Business%20Analyst%20%E2%80%A2%20Curious%20Mind%20%E2%80%A2%20Problem%20Solver&descAlignY=58)
+![Header](https://capsule-render.vercel.app/api?type=soft&reversal=true&color=0:5B21B6,100:0B1354&height=200&section=header&text=Suraj%20Chavan&fontSize=52&fontColor=ffffff&fontAlignY=36&desc=Data%20Analyst%20%E2%80%A2%20Business%20Analyst%20%E2%80%A2%20Curious%20Mind%20%E2%80%A2%20Problem%20Solver&descAlignY=58)
 
-![Footer](https://capsule-render.vercel.app/api?type=slice&color=0:0C1731,50:19176D,100:6220B6&height=120&section=footer)
+![Footer](https://capsule-render.vercel.app/api?type=soft&reversal=true&color=0:5B21B6,100:0B1354&height=120&section=footer)
 
 <details><summary>Code</summary>
 
 ```markdown
-![Header](https://capsule-render.vercel.app/api?type=slice&color=0:0C1731,50:19176D,100:6220B6&height=200&section=header&text=Suraj%20Chavan&fontSize=52&fontColor=ffffff&fontAlignY=36&desc=Data%20Analyst%20%E2%80%A2%20Business%20Analyst%20%E2%80%A2%20Curious%20Mind%20%E2%80%A2%20Problem%20Solver&descAlignY=58)
+![Header](https://capsule-render.vercel.app/api?type=soft&reversal=true&color=0:5B21B6,100:0B1354&height=200&section=header&text=Suraj%20Chavan&fontSize=52&fontColor=ffffff&fontAlignY=36&desc=Data%20Analyst%20%E2%80%A2%20Business%20Analyst%20%E2%80%A2%20Curious%20Mind%20%E2%80%A2%20Problem%20Solver&descAlignY=58)
 
-![Footer](https://capsule-render.vercel.app/api?type=slice&color=0:0C1731,50:19176D,100:6220B6&height=120&section=footer)
+![Footer](https://capsule-render.vercel.app/api?type=soft&reversal=true&color=0:5B21B6,100:0B1354&height=120&section=footer)
 ```
 
 </details>
 
-## 33. Slice mirrored
+## 33. Rounded, violet to midnight
 
-![Header](https://capsule-render.vercel.app/api?type=slice&reversal=true&color=0:0C1231,50:23176D,100:7420B6&height=200&section=header&text=Suraj%20Chavan&fontSize=52&fontColor=ffffff&fontAlignY=36&desc=Data%20Analyst%20%E2%80%A2%20Business%20Analyst%20%E2%80%A2%20Curious%20Mind%20%E2%80%A2%20Problem%20Solver&descAlignY=58)
+![Header](https://capsule-render.vercel.app/api?type=rounded&color=0:5B21B6,100:0B1354&height=200&section=header&text=Suraj%20Chavan&fontSize=52&fontColor=ffffff&fontAlignY=36&desc=Data%20Analyst%20%E2%80%A2%20Business%20Analyst%20%E2%80%A2%20Curious%20Mind%20%E2%80%A2%20Problem%20Solver&descAlignY=58)
 
-![Footer](https://capsule-render.vercel.app/api?type=slice&reversal=true&color=0:0C1231,50:23176D,100:7420B6&height=120&section=footer)
+![Footer](https://capsule-render.vercel.app/api?type=rounded&color=0:5B21B6,100:0B1354&height=120&section=footer)
 
 <details><summary>Code</summary>
 
 ```markdown
-![Header](https://capsule-render.vercel.app/api?type=slice&reversal=true&color=0:0C1231,50:23176D,100:7420B6&height=200&section=header&text=Suraj%20Chavan&fontSize=52&fontColor=ffffff&fontAlignY=36&desc=Data%20Analyst%20%E2%80%A2%20Business%20Analyst%20%E2%80%A2%20Curious%20Mind%20%E2%80%A2%20Problem%20Solver&descAlignY=58)
+![Header](https://capsule-render.vercel.app/api?type=rounded&color=0:5B21B6,100:0B1354&height=200&section=header&text=Suraj%20Chavan&fontSize=52&fontColor=ffffff&fontAlignY=36&desc=Data%20Analyst%20%E2%80%A2%20Business%20Analyst%20%E2%80%A2%20Curious%20Mind%20%E2%80%A2%20Problem%20Solver&descAlignY=58)
 
-![Footer](https://capsule-render.vercel.app/api?type=slice&reversal=true&color=0:0C1231,50:23176D,100:7420B6&height=120&section=footer)
+![Footer](https://capsule-render.vercel.app/api?type=rounded&color=0:5B21B6,100:0B1354&height=120&section=footer)
 ```
 
 </details>
 
-## 34. Soft
+## 34. Rounded, violet to midnight, mirrored
 
-![Header](https://capsule-render.vercel.app/api?type=soft&color=0:0C0E31,50:2E176D,100:8620B6&height=200&section=header&text=Suraj%20Chavan&fontSize=52&fontColor=ffffff&fontAlignY=36&desc=Data%20Analyst%20%E2%80%A2%20Business%20Analyst%20%E2%80%A2%20Curious%20Mind%20%E2%80%A2%20Problem%20Solver&descAlignY=58)
+![Header](https://capsule-render.vercel.app/api?type=rounded&reversal=true&color=0:5B21B6,100:0B1354&height=200&section=header&text=Suraj%20Chavan&fontSize=52&fontColor=ffffff&fontAlignY=36&desc=Data%20Analyst%20%E2%80%A2%20Business%20Analyst%20%E2%80%A2%20Curious%20Mind%20%E2%80%A2%20Problem%20Solver&descAlignY=58)
 
-![Footer](https://capsule-render.vercel.app/api?type=soft&color=0:0C0E31,50:2E176D,100:8620B6&height=120&section=footer)
+![Footer](https://capsule-render.vercel.app/api?type=rounded&reversal=true&color=0:5B21B6,100:0B1354&height=120&section=footer)
 
 <details><summary>Code</summary>
 
 ```markdown
-![Header](https://capsule-render.vercel.app/api?type=soft&color=0:0C0E31,50:2E176D,100:8620B6&height=200&section=header&text=Suraj%20Chavan&fontSize=52&fontColor=ffffff&fontAlignY=36&desc=Data%20Analyst%20%E2%80%A2%20Business%20Analyst%20%E2%80%A2%20Curious%20Mind%20%E2%80%A2%20Problem%20Solver&descAlignY=58)
+![Header](https://capsule-render.vercel.app/api?type=rounded&reversal=true&color=0:5B21B6,100:0B1354&height=200&section=header&text=Suraj%20Chavan&fontSize=52&fontColor=ffffff&fontAlignY=36&desc=Data%20Analyst%20%E2%80%A2%20Business%20Analyst%20%E2%80%A2%20Curious%20Mind%20%E2%80%A2%20Problem%20Solver&descAlignY=58)
 
-![Footer](https://capsule-render.vercel.app/api?type=soft&color=0:0C0E31,50:2E176D,100:8620B6&height=120&section=footer)
+![Footer](https://capsule-render.vercel.app/api?type=rounded&reversal=true&color=0:5B21B6,100:0B1354&height=120&section=footer)
 ```
 
 </details>
 
-## 35. Rounded
+## 35. Rect, violet to midnight
 
-![Header](https://capsule-render.vercel.app/api?type=rounded&color=0:0F0C31,50:38176D,100:9820B6&height=200&section=header&text=Suraj%20Chavan&fontSize=52&fontColor=ffffff&fontAlignY=36&desc=Data%20Analyst%20%E2%80%A2%20Business%20Analyst%20%E2%80%A2%20Curious%20Mind%20%E2%80%A2%20Problem%20Solver&descAlignY=58)
+![Header](https://capsule-render.vercel.app/api?type=rect&color=0:5B21B6,100:0B1354&height=200&section=header&text=Suraj%20Chavan&fontSize=52&fontColor=ffffff&fontAlignY=36&desc=Data%20Analyst%20%E2%80%A2%20Business%20Analyst%20%E2%80%A2%20Curious%20Mind%20%E2%80%A2%20Problem%20Solver&descAlignY=58)
 
-![Footer](https://capsule-render.vercel.app/api?type=rounded&color=0:0F0C31,50:38176D,100:9820B6&height=120&section=footer)
+![Footer](https://capsule-render.vercel.app/api?type=rect&color=0:5B21B6,100:0B1354&height=120&section=footer)
 
 <details><summary>Code</summary>
 
 ```markdown
-![Header](https://capsule-render.vercel.app/api?type=rounded&color=0:0F0C31,50:38176D,100:9820B6&height=200&section=header&text=Suraj%20Chavan&fontSize=52&fontColor=ffffff&fontAlignY=36&desc=Data%20Analyst%20%E2%80%A2%20Business%20Analyst%20%E2%80%A2%20Curious%20Mind%20%E2%80%A2%20Problem%20Solver&descAlignY=58)
+![Header](https://capsule-render.vercel.app/api?type=rect&color=0:5B21B6,100:0B1354&height=200&section=header&text=Suraj%20Chavan&fontSize=52&fontColor=ffffff&fontAlignY=36&desc=Data%20Analyst%20%E2%80%A2%20Business%20Analyst%20%E2%80%A2%20Curious%20Mind%20%E2%80%A2%20Problem%20Solver&descAlignY=58)
 
-![Footer](https://capsule-render.vercel.app/api?type=rounded&color=0:0F0C31,50:38176D,100:9820B6&height=120&section=footer)
+![Footer](https://capsule-render.vercel.app/api?type=rect&color=0:5B21B6,100:0B1354&height=120&section=footer)
 ```
 
 </details>
 
-## 36. Rectangle
+## 36. Rect, violet to midnight, mirrored
 
-![Header](https://capsule-render.vercel.app/api?type=rect&color=0:140C31,50:42176D,100:AA20B6&height=200&section=header&text=Suraj%20Chavan&fontSize=52&fontColor=ffffff&fontAlignY=36&desc=Data%20Analyst%20%E2%80%A2%20Business%20Analyst%20%E2%80%A2%20Curious%20Mind%20%E2%80%A2%20Problem%20Solver&descAlignY=58)
+![Header](https://capsule-render.vercel.app/api?type=rect&reversal=true&color=0:5B21B6,100:0B1354&height=200&section=header&text=Suraj%20Chavan&fontSize=52&fontColor=ffffff&fontAlignY=36&desc=Data%20Analyst%20%E2%80%A2%20Business%20Analyst%20%E2%80%A2%20Curious%20Mind%20%E2%80%A2%20Problem%20Solver&descAlignY=58)
 
-![Footer](https://capsule-render.vercel.app/api?type=rect&color=0:140C31,50:42176D,100:AA20B6&height=120&section=footer)
+![Footer](https://capsule-render.vercel.app/api?type=rect&reversal=true&color=0:5B21B6,100:0B1354&height=120&section=footer)
 
 <details><summary>Code</summary>
 
 ```markdown
-![Header](https://capsule-render.vercel.app/api?type=rect&color=0:140C31,50:42176D,100:AA20B6&height=200&section=header&text=Suraj%20Chavan&fontSize=52&fontColor=ffffff&fontAlignY=36&desc=Data%20Analyst%20%E2%80%A2%20Business%20Analyst%20%E2%80%A2%20Curious%20Mind%20%E2%80%A2%20Problem%20Solver&descAlignY=58)
+![Header](https://capsule-render.vercel.app/api?type=rect&reversal=true&color=0:5B21B6,100:0B1354&height=200&section=header&text=Suraj%20Chavan&fontSize=52&fontColor=ffffff&fontAlignY=36&desc=Data%20Analyst%20%E2%80%A2%20Business%20Analyst%20%E2%80%A2%20Curious%20Mind%20%E2%80%A2%20Problem%20Solver&descAlignY=58)
 
-![Footer](https://capsule-render.vercel.app/api?type=rect&color=0:140C31,50:42176D,100:AA20B6&height=120&section=footer)
+![Footer](https://capsule-render.vercel.app/api?type=rect&reversal=true&color=0:5B21B6,100:0B1354&height=120&section=footer)
 ```
 
 </details>
 
-## 37. Venom
+## 37. Cylinder, violet to midnight
 
-![Header](https://capsule-render.vercel.app/api?type=venom&color=0:180C31,50:4D176D,100:B620B0&height=200&section=header&text=Suraj%20Chavan&fontSize=52&fontColor=ffffff&fontAlignY=36&desc=Data%20Analyst%20%E2%80%A2%20Business%20Analyst%20%E2%80%A2%20Curious%20Mind%20%E2%80%A2%20Problem%20Solver&descAlignY=58)
+![Header](https://capsule-render.vercel.app/api?type=cylinder&color=0:5B21B6,100:0B1354&height=200&section=header&text=Suraj%20Chavan&fontSize=52&fontColor=ffffff&fontAlignY=36&desc=Data%20Analyst%20%E2%80%A2%20Business%20Analyst%20%E2%80%A2%20Curious%20Mind%20%E2%80%A2%20Problem%20Solver&descAlignY=58)
 
-![Footer](https://capsule-render.vercel.app/api?type=venom&color=0:180C31,50:4D176D,100:B620B0&height=120&section=footer)
+![Footer](https://capsule-render.vercel.app/api?type=cylinder&color=0:5B21B6,100:0B1354&height=120&section=footer)
 
 <details><summary>Code</summary>
 
 ```markdown
-![Header](https://capsule-render.vercel.app/api?type=venom&color=0:180C31,50:4D176D,100:B620B0&height=200&section=header&text=Suraj%20Chavan&fontSize=52&fontColor=ffffff&fontAlignY=36&desc=Data%20Analyst%20%E2%80%A2%20Business%20Analyst%20%E2%80%A2%20Curious%20Mind%20%E2%80%A2%20Problem%20Solver&descAlignY=58)
+![Header](https://capsule-render.vercel.app/api?type=cylinder&color=0:5B21B6,100:0B1354&height=200&section=header&text=Suraj%20Chavan&fontSize=52&fontColor=ffffff&fontAlignY=36&desc=Data%20Analyst%20%E2%80%A2%20Business%20Analyst%20%E2%80%A2%20Curious%20Mind%20%E2%80%A2%20Problem%20Solver&descAlignY=58)
 
-![Footer](https://capsule-render.vercel.app/api?type=venom&color=0:180C31,50:4D176D,100:B620B0&height=120&section=footer)
+![Footer](https://capsule-render.vercel.app/api?type=cylinder&color=0:5B21B6,100:0B1354&height=120&section=footer)
 ```
 
 </details>
 
-## 38. Waving
+## 38. Cylinder, violet to midnight, mirrored
 
-![Header](https://capsule-render.vercel.app/api?type=waving&reversal=true&color=0:1C0C31,50:57176D,100:B6209E&height=200&section=header&text=Suraj%20Chavan&fontSize=52&fontColor=ffffff&fontAlignY=36&desc=Data%20Analyst%20%E2%80%A2%20Business%20Analyst%20%E2%80%A2%20Curious%20Mind%20%E2%80%A2%20Problem%20Solver&descAlignY=58)
+![Header](https://capsule-render.vercel.app/api?type=cylinder&reversal=true&color=0:5B21B6,100:0B1354&height=200&section=header&text=Suraj%20Chavan&fontSize=52&fontColor=ffffff&fontAlignY=36&desc=Data%20Analyst%20%E2%80%A2%20Business%20Analyst%20%E2%80%A2%20Curious%20Mind%20%E2%80%A2%20Problem%20Solver&descAlignY=58)
 
-![Footer](https://capsule-render.vercel.app/api?type=waving&reversal=true&color=0:1C0C31,50:57176D,100:B6209E&height=120&section=footer)
+![Footer](https://capsule-render.vercel.app/api?type=cylinder&reversal=true&color=0:5B21B6,100:0B1354&height=120&section=footer)
 
 <details><summary>Code</summary>
 
 ```markdown
-![Header](https://capsule-render.vercel.app/api?type=waving&reversal=true&color=0:1C0C31,50:57176D,100:B6209E&height=200&section=header&text=Suraj%20Chavan&fontSize=52&fontColor=ffffff&fontAlignY=36&desc=Data%20Analyst%20%E2%80%A2%20Business%20Analyst%20%E2%80%A2%20Curious%20Mind%20%E2%80%A2%20Problem%20Solver&descAlignY=58)
+![Header](https://capsule-render.vercel.app/api?type=cylinder&reversal=true&color=0:5B21B6,100:0B1354&height=200&section=header&text=Suraj%20Chavan&fontSize=52&fontColor=ffffff&fontAlignY=36&desc=Data%20Analyst%20%E2%80%A2%20Business%20Analyst%20%E2%80%A2%20Curious%20Mind%20%E2%80%A2%20Problem%20Solver&descAlignY=58)
 
-![Footer](https://capsule-render.vercel.app/api?type=waving&reversal=true&color=0:1C0C31,50:57176D,100:B6209E&height=120&section=footer)
+![Footer](https://capsule-render.vercel.app/api?type=cylinder&reversal=true&color=0:5B21B6,100:0B1354&height=120&section=footer)
 ```
 
 </details>
 
-## 39. Wave
+## 39. Venom, violet to midnight
 
-![Header](https://capsule-render.vercel.app/api?type=wave&color=0:210C31,50:61176D,100:B6208C&height=200&section=header&text=Suraj%20Chavan&fontSize=52&fontColor=ffffff&fontAlignY=36&desc=Data%20Analyst%20%E2%80%A2%20Business%20Analyst%20%E2%80%A2%20Curious%20Mind%20%E2%80%A2%20Problem%20Solver&descAlignY=58)
+![Header](https://capsule-render.vercel.app/api?type=venom&color=0:5B21B6,100:0B1354&height=200&section=header&text=Suraj%20Chavan&fontSize=52&fontColor=ffffff&fontAlignY=36&desc=Data%20Analyst%20%E2%80%A2%20Business%20Analyst%20%E2%80%A2%20Curious%20Mind%20%E2%80%A2%20Problem%20Solver&descAlignY=58)
 
-![Footer](https://capsule-render.vercel.app/api?type=wave&color=0:210C31,50:61176D,100:B6208C&height=120&section=footer)
+![Footer](https://capsule-render.vercel.app/api?type=venom&color=0:5B21B6,100:0B1354&height=120&section=footer)
 
 <details><summary>Code</summary>
 
 ```markdown
-![Header](https://capsule-render.vercel.app/api?type=wave&color=0:210C31,50:61176D,100:B6208C&height=200&section=header&text=Suraj%20Chavan&fontSize=52&fontColor=ffffff&fontAlignY=36&desc=Data%20Analyst%20%E2%80%A2%20Business%20Analyst%20%E2%80%A2%20Curious%20Mind%20%E2%80%A2%20Problem%20Solver&descAlignY=58)
+![Header](https://capsule-render.vercel.app/api?type=venom&color=0:5B21B6,100:0B1354&height=200&section=header&text=Suraj%20Chavan&fontSize=52&fontColor=ffffff&fontAlignY=36&desc=Data%20Analyst%20%E2%80%A2%20Business%20Analyst%20%E2%80%A2%20Curious%20Mind%20%E2%80%A2%20Problem%20Solver&descAlignY=58)
 
-![Footer](https://capsule-render.vercel.app/api?type=wave&color=0:210C31,50:61176D,100:B6208C&height=120&section=footer)
+![Footer](https://capsule-render.vercel.app/api?type=venom&color=0:5B21B6,100:0B1354&height=120&section=footer)
 ```
 
 </details>
 
-## 40. Shark
+## 40. Venom, violet to midnight, mirrored
 
-![Header](https://capsule-render.vercel.app/api?type=shark&color=0:250C31,50:6C176D,100:B6207A&height=200&section=header&text=Suraj%20Chavan&fontSize=52&fontColor=ffffff&fontAlignY=36&desc=Data%20Analyst%20%E2%80%A2%20Business%20Analyst%20%E2%80%A2%20Curious%20Mind%20%E2%80%A2%20Problem%20Solver&descAlignY=58)
+![Header](https://capsule-render.vercel.app/api?type=venom&reversal=true&color=0:5B21B6,100:0B1354&height=200&section=header&text=Suraj%20Chavan&fontSize=52&fontColor=ffffff&fontAlignY=36&desc=Data%20Analyst%20%E2%80%A2%20Business%20Analyst%20%E2%80%A2%20Curious%20Mind%20%E2%80%A2%20Problem%20Solver&descAlignY=58)
 
-![Footer](https://capsule-render.vercel.app/api?type=shark&color=0:250C31,50:6C176D,100:B6207A&height=120&section=footer)
+![Footer](https://capsule-render.vercel.app/api?type=venom&reversal=true&color=0:5B21B6,100:0B1354&height=120&section=footer)
 
 <details><summary>Code</summary>
 
 ```markdown
-![Header](https://capsule-render.vercel.app/api?type=shark&color=0:250C31,50:6C176D,100:B6207A&height=200&section=header&text=Suraj%20Chavan&fontSize=52&fontColor=ffffff&fontAlignY=36&desc=Data%20Analyst%20%E2%80%A2%20Business%20Analyst%20%E2%80%A2%20Curious%20Mind%20%E2%80%A2%20Problem%20Solver&descAlignY=58)
+![Header](https://capsule-render.vercel.app/api?type=venom&reversal=true&color=0:5B21B6,100:0B1354&height=200&section=header&text=Suraj%20Chavan&fontSize=52&fontColor=ffffff&fontAlignY=36&desc=Data%20Analyst%20%E2%80%A2%20Business%20Analyst%20%E2%80%A2%20Curious%20Mind%20%E2%80%A2%20Problem%20Solver&descAlignY=58)
 
-![Footer](https://capsule-render.vercel.app/api?type=shark&color=0:250C31,50:6C176D,100:B6207A&height=120&section=footer)
+![Footer](https://capsule-render.vercel.app/api?type=venom&reversal=true&color=0:5B21B6,100:0B1354&height=120&section=footer)
 ```
 
 </details>
 
-## 41. Egg
+## 41. Waving, violet centre
 
-![Header](https://capsule-render.vercel.app/api?type=egg&color=0:2A0C31,50:6D1765,100:B62068&height=200&section=header&text=Suraj%20Chavan&fontSize=52&fontColor=ffffff&fontAlignY=36&desc=Data%20Analyst%20%E2%80%A2%20Business%20Analyst%20%E2%80%A2%20Curious%20Mind%20%E2%80%A2%20Problem%20Solver&descAlignY=58)
+![Header](https://capsule-render.vercel.app/api?type=waving&color=0:0A1045,50:6D28D9,100:0A1045&height=200&section=header&text=Suraj%20Chavan&fontSize=52&fontColor=ffffff&fontAlignY=36&desc=Data%20Analyst%20%E2%80%A2%20Business%20Analyst%20%E2%80%A2%20Curious%20Mind%20%E2%80%A2%20Problem%20Solver&descAlignY=58)
 
-![Footer](https://capsule-render.vercel.app/api?type=egg&color=0:2A0C31,50:6D1765,100:B62068&height=120&section=footer)
+![Footer](https://capsule-render.vercel.app/api?type=waving&color=0:0A1045,50:6D28D9,100:0A1045&height=120&section=footer)
 
 <details><summary>Code</summary>
 
 ```markdown
-![Header](https://capsule-render.vercel.app/api?type=egg&color=0:2A0C31,50:6D1765,100:B62068&height=200&section=header&text=Suraj%20Chavan&fontSize=52&fontColor=ffffff&fontAlignY=36&desc=Data%20Analyst%20%E2%80%A2%20Business%20Analyst%20%E2%80%A2%20Curious%20Mind%20%E2%80%A2%20Problem%20Solver&descAlignY=58)
+![Header](https://capsule-render.vercel.app/api?type=waving&color=0:0A1045,50:6D28D9,100:0A1045&height=200&section=header&text=Suraj%20Chavan&fontSize=52&fontColor=ffffff&fontAlignY=36&desc=Data%20Analyst%20%E2%80%A2%20Business%20Analyst%20%E2%80%A2%20Curious%20Mind%20%E2%80%A2%20Problem%20Solver&descAlignY=58)
 
-![Footer](https://capsule-render.vercel.app/api?type=egg&color=0:2A0C31,50:6D1765,100:B62068&height=120&section=footer)
+![Footer](https://capsule-render.vercel.app/api?type=waving&color=0:0A1045,50:6D28D9,100:0A1045&height=120&section=footer)
 ```
 
 </details>
 
-## 42. Slice
+## 42. Waving, violet centre, mirrored
 
-![Header](https://capsule-render.vercel.app/api?type=slice&color=0:2E0C31,50:6D175A,100:B62056&height=200&section=header&text=Suraj%20Chavan&fontSize=52&fontColor=ffffff&fontAlignY=36&desc=Data%20Analyst%20%E2%80%A2%20Business%20Analyst%20%E2%80%A2%20Curious%20Mind%20%E2%80%A2%20Problem%20Solver&descAlignY=58)
+![Header](https://capsule-render.vercel.app/api?type=waving&reversal=true&color=0:0A1045,50:6D28D9,100:0A1045&height=200&section=header&text=Suraj%20Chavan&fontSize=52&fontColor=ffffff&fontAlignY=36&desc=Data%20Analyst%20%E2%80%A2%20Business%20Analyst%20%E2%80%A2%20Curious%20Mind%20%E2%80%A2%20Problem%20Solver&descAlignY=58)
 
-![Footer](https://capsule-render.vercel.app/api?type=slice&color=0:2E0C31,50:6D175A,100:B62056&height=120&section=footer)
+![Footer](https://capsule-render.vercel.app/api?type=waving&reversal=true&color=0:0A1045,50:6D28D9,100:0A1045&height=120&section=footer)
 
 <details><summary>Code</summary>
 
 ```markdown
-![Header](https://capsule-render.vercel.app/api?type=slice&color=0:2E0C31,50:6D175A,100:B62056&height=200&section=header&text=Suraj%20Chavan&fontSize=52&fontColor=ffffff&fontAlignY=36&desc=Data%20Analyst%20%E2%80%A2%20Business%20Analyst%20%E2%80%A2%20Curious%20Mind%20%E2%80%A2%20Problem%20Solver&descAlignY=58)
+![Header](https://capsule-render.vercel.app/api?type=waving&reversal=true&color=0:0A1045,50:6D28D9,100:0A1045&height=200&section=header&text=Suraj%20Chavan&fontSize=52&fontColor=ffffff&fontAlignY=36&desc=Data%20Analyst%20%E2%80%A2%20Business%20Analyst%20%E2%80%A2%20Curious%20Mind%20%E2%80%A2%20Problem%20Solver&descAlignY=58)
 
-![Footer](https://capsule-render.vercel.app/api?type=slice&color=0:2E0C31,50:6D175A,100:B62056&height=120&section=footer)
+![Footer](https://capsule-render.vercel.app/api?type=waving&reversal=true&color=0:0A1045,50:6D28D9,100:0A1045&height=120&section=footer)
 ```
 
 </details>
 
-## 43. Slice mirrored
+## 43. Wave, violet centre
 
-![Header](https://capsule-render.vercel.app/api?type=slice&reversal=true&color=0:310C2F,50:6D1750,100:B62044&height=200&section=header&text=Suraj%20Chavan&fontSize=52&fontColor=ffffff&fontAlignY=36&desc=Data%20Analyst%20%E2%80%A2%20Business%20Analyst%20%E2%80%A2%20Curious%20Mind%20%E2%80%A2%20Problem%20Solver&descAlignY=58)
+![Header](https://capsule-render.vercel.app/api?type=wave&color=0:0A1045,50:6D28D9,100:0A1045&height=200&section=header&text=Suraj%20Chavan&fontSize=52&fontColor=ffffff&fontAlignY=36&desc=Data%20Analyst%20%E2%80%A2%20Business%20Analyst%20%E2%80%A2%20Curious%20Mind%20%E2%80%A2%20Problem%20Solver&descAlignY=58)
 
-![Footer](https://capsule-render.vercel.app/api?type=slice&reversal=true&color=0:310C2F,50:6D1750,100:B62044&height=120&section=footer)
+![Footer](https://capsule-render.vercel.app/api?type=wave&color=0:0A1045,50:6D28D9,100:0A1045&height=120&section=footer)
 
 <details><summary>Code</summary>
 
 ```markdown
-![Header](https://capsule-render.vercel.app/api?type=slice&reversal=true&color=0:310C2F,50:6D1750,100:B62044&height=200&section=header&text=Suraj%20Chavan&fontSize=52&fontColor=ffffff&fontAlignY=36&desc=Data%20Analyst%20%E2%80%A2%20Business%20Analyst%20%E2%80%A2%20Curious%20Mind%20%E2%80%A2%20Problem%20Solver&descAlignY=58)
+![Header](https://capsule-render.vercel.app/api?type=wave&color=0:0A1045,50:6D28D9,100:0A1045&height=200&section=header&text=Suraj%20Chavan&fontSize=52&fontColor=ffffff&fontAlignY=36&desc=Data%20Analyst%20%E2%80%A2%20Business%20Analyst%20%E2%80%A2%20Curious%20Mind%20%E2%80%A2%20Problem%20Solver&descAlignY=58)
 
-![Footer](https://capsule-render.vercel.app/api?type=slice&reversal=true&color=0:310C2F,50:6D1750,100:B62044&height=120&section=footer)
+![Footer](https://capsule-render.vercel.app/api?type=wave&color=0:0A1045,50:6D28D9,100:0A1045&height=120&section=footer)
 ```
 
 </details>
 
-## 44. Soft
+## 44. Wave, violet centre, mirrored
 
-![Header](https://capsule-render.vercel.app/api?type=soft&color=0:310C2B,50:6D1746,100:B62032&height=200&section=header&text=Suraj%20Chavan&fontSize=52&fontColor=ffffff&fontAlignY=36&desc=Data%20Analyst%20%E2%80%A2%20Business%20Analyst%20%E2%80%A2%20Curious%20Mind%20%E2%80%A2%20Problem%20Solver&descAlignY=58)
+![Header](https://capsule-render.vercel.app/api?type=wave&reversal=true&color=0:0A1045,50:6D28D9,100:0A1045&height=200&section=header&text=Suraj%20Chavan&fontSize=52&fontColor=ffffff&fontAlignY=36&desc=Data%20Analyst%20%E2%80%A2%20Business%20Analyst%20%E2%80%A2%20Curious%20Mind%20%E2%80%A2%20Problem%20Solver&descAlignY=58)
 
-![Footer](https://capsule-render.vercel.app/api?type=soft&color=0:310C2B,50:6D1746,100:B62032&height=120&section=footer)
+![Footer](https://capsule-render.vercel.app/api?type=wave&reversal=true&color=0:0A1045,50:6D28D9,100:0A1045&height=120&section=footer)
 
 <details><summary>Code</summary>
 
 ```markdown
-![Header](https://capsule-render.vercel.app/api?type=soft&color=0:310C2B,50:6D1746,100:B62032&height=200&section=header&text=Suraj%20Chavan&fontSize=52&fontColor=ffffff&fontAlignY=36&desc=Data%20Analyst%20%E2%80%A2%20Business%20Analyst%20%E2%80%A2%20Curious%20Mind%20%E2%80%A2%20Problem%20Solver&descAlignY=58)
+![Header](https://capsule-render.vercel.app/api?type=wave&reversal=true&color=0:0A1045,50:6D28D9,100:0A1045&height=200&section=header&text=Suraj%20Chavan&fontSize=52&fontColor=ffffff&fontAlignY=36&desc=Data%20Analyst%20%E2%80%A2%20Business%20Analyst%20%E2%80%A2%20Curious%20Mind%20%E2%80%A2%20Problem%20Solver&descAlignY=58)
 
-![Footer](https://capsule-render.vercel.app/api?type=soft&color=0:310C2B,50:6D1746,100:B62032&height=120&section=footer)
+![Footer](https://capsule-render.vercel.app/api?type=wave&reversal=true&color=0:0A1045,50:6D28D9,100:0A1045&height=120&section=footer)
 ```
 
 </details>
 
-## 45. Rounded
+## 45. Egg, violet centre
 
-![Header](https://capsule-render.vercel.app/api?type=rounded&color=0:310C27,50:6D173B,100:B62020&height=200&section=header&text=Suraj%20Chavan&fontSize=52&fontColor=ffffff&fontAlignY=36&desc=Data%20Analyst%20%E2%80%A2%20Business%20Analyst%20%E2%80%A2%20Curious%20Mind%20%E2%80%A2%20Problem%20Solver&descAlignY=58)
+![Header](https://capsule-render.vercel.app/api?type=egg&color=0:0A1045,50:6D28D9,100:0A1045&height=200&section=header&text=Suraj%20Chavan&fontSize=52&fontColor=ffffff&fontAlignY=36&desc=Data%20Analyst%20%E2%80%A2%20Business%20Analyst%20%E2%80%A2%20Curious%20Mind%20%E2%80%A2%20Problem%20Solver&descAlignY=58)
 
-![Footer](https://capsule-render.vercel.app/api?type=rounded&color=0:310C27,50:6D173B,100:B62020&height=120&section=footer)
+![Footer](https://capsule-render.vercel.app/api?type=egg&color=0:0A1045,50:6D28D9,100:0A1045&height=120&section=footer)
 
 <details><summary>Code</summary>
 
 ```markdown
-![Header](https://capsule-render.vercel.app/api?type=rounded&color=0:310C27,50:6D173B,100:B62020&height=200&section=header&text=Suraj%20Chavan&fontSize=52&fontColor=ffffff&fontAlignY=36&desc=Data%20Analyst%20%E2%80%A2%20Business%20Analyst%20%E2%80%A2%20Curious%20Mind%20%E2%80%A2%20Problem%20Solver&descAlignY=58)
+![Header](https://capsule-render.vercel.app/api?type=egg&color=0:0A1045,50:6D28D9,100:0A1045&height=200&section=header&text=Suraj%20Chavan&fontSize=52&fontColor=ffffff&fontAlignY=36&desc=Data%20Analyst%20%E2%80%A2%20Business%20Analyst%20%E2%80%A2%20Curious%20Mind%20%E2%80%A2%20Problem%20Solver&descAlignY=58)
 
-![Footer](https://capsule-render.vercel.app/api?type=rounded&color=0:310C27,50:6D173B,100:B62020&height=120&section=footer)
+![Footer](https://capsule-render.vercel.app/api?type=egg&color=0:0A1045,50:6D28D9,100:0A1045&height=120&section=footer)
 ```
 
 </details>
 
-## 46. Rectangle
+## 46. Egg, violet centre, mirrored
 
-![Header](https://capsule-render.vercel.app/api?type=rect&color=0:310C22,50:6D1731,100:B63220&height=200&section=header&text=Suraj%20Chavan&fontSize=52&fontColor=ffffff&fontAlignY=36&desc=Data%20Analyst%20%E2%80%A2%20Business%20Analyst%20%E2%80%A2%20Curious%20Mind%20%E2%80%A2%20Problem%20Solver&descAlignY=58)
+![Header](https://capsule-render.vercel.app/api?type=egg&reversal=true&color=0:0A1045,50:6D28D9,100:0A1045&height=200&section=header&text=Suraj%20Chavan&fontSize=52&fontColor=ffffff&fontAlignY=36&desc=Data%20Analyst%20%E2%80%A2%20Business%20Analyst%20%E2%80%A2%20Curious%20Mind%20%E2%80%A2%20Problem%20Solver&descAlignY=58)
 
-![Footer](https://capsule-render.vercel.app/api?type=rect&color=0:310C22,50:6D1731,100:B63220&height=120&section=footer)
+![Footer](https://capsule-render.vercel.app/api?type=egg&reversal=true&color=0:0A1045,50:6D28D9,100:0A1045&height=120&section=footer)
 
 <details><summary>Code</summary>
 
 ```markdown
-![Header](https://capsule-render.vercel.app/api?type=rect&color=0:310C22,50:6D1731,100:B63220&height=200&section=header&text=Suraj%20Chavan&fontSize=52&fontColor=ffffff&fontAlignY=36&desc=Data%20Analyst%20%E2%80%A2%20Business%20Analyst%20%E2%80%A2%20Curious%20Mind%20%E2%80%A2%20Problem%20Solver&descAlignY=58)
+![Header](https://capsule-render.vercel.app/api?type=egg&reversal=true&color=0:0A1045,50:6D28D9,100:0A1045&height=200&section=header&text=Suraj%20Chavan&fontSize=52&fontColor=ffffff&fontAlignY=36&desc=Data%20Analyst%20%E2%80%A2%20Business%20Analyst%20%E2%80%A2%20Curious%20Mind%20%E2%80%A2%20Problem%20Solver&descAlignY=58)
 
-![Footer](https://capsule-render.vercel.app/api?type=rect&color=0:310C22,50:6D1731,100:B63220&height=120&section=footer)
+![Footer](https://capsule-render.vercel.app/api?type=egg&reversal=true&color=0:0A1045,50:6D28D9,100:0A1045&height=120&section=footer)
 ```
 
 </details>
 
-## 47. Venom
+## 47. Shark, violet centre
 
-![Header](https://capsule-render.vercel.app/api?type=venom&color=0:310C1E,50:6D1727,100:B64420&height=200&section=header&text=Suraj%20Chavan&fontSize=52&fontColor=ffffff&fontAlignY=36&desc=Data%20Analyst%20%E2%80%A2%20Business%20Analyst%20%E2%80%A2%20Curious%20Mind%20%E2%80%A2%20Problem%20Solver&descAlignY=58)
+![Header](https://capsule-render.vercel.app/api?type=shark&color=0:0A1045,50:6D28D9,100:0A1045&height=200&section=header&text=Suraj%20Chavan&fontSize=52&fontColor=ffffff&fontAlignY=36&desc=Data%20Analyst%20%E2%80%A2%20Business%20Analyst%20%E2%80%A2%20Curious%20Mind%20%E2%80%A2%20Problem%20Solver&descAlignY=58)
 
-![Footer](https://capsule-render.vercel.app/api?type=venom&color=0:310C1E,50:6D1727,100:B64420&height=120&section=footer)
+![Footer](https://capsule-render.vercel.app/api?type=shark&color=0:0A1045,50:6D28D9,100:0A1045&height=120&section=footer)
 
 <details><summary>Code</summary>
 
 ```markdown
-![Header](https://capsule-render.vercel.app/api?type=venom&color=0:310C1E,50:6D1727,100:B64420&height=200&section=header&text=Suraj%20Chavan&fontSize=52&fontColor=ffffff&fontAlignY=36&desc=Data%20Analyst%20%E2%80%A2%20Business%20Analyst%20%E2%80%A2%20Curious%20Mind%20%E2%80%A2%20Problem%20Solver&descAlignY=58)
+![Header](https://capsule-render.vercel.app/api?type=shark&color=0:0A1045,50:6D28D9,100:0A1045&height=200&section=header&text=Suraj%20Chavan&fontSize=52&fontColor=ffffff&fontAlignY=36&desc=Data%20Analyst%20%E2%80%A2%20Business%20Analyst%20%E2%80%A2%20Curious%20Mind%20%E2%80%A2%20Problem%20Solver&descAlignY=58)
 
-![Footer](https://capsule-render.vercel.app/api?type=venom&color=0:310C1E,50:6D1727,100:B64420&height=120&section=footer)
+![Footer](https://capsule-render.vercel.app/api?type=shark&color=0:0A1045,50:6D28D9,100:0A1045&height=120&section=footer)
 ```
 
 </details>
 
-## 48. Waving
+## 48. Shark, violet centre, mirrored
 
-![Header](https://capsule-render.vercel.app/api?type=waving&reversal=true&color=0:310C19,50:6D171C,100:B65620&height=200&section=header&text=Suraj%20Chavan&fontSize=52&fontColor=ffffff&fontAlignY=36&desc=Data%20Analyst%20%E2%80%A2%20Business%20Analyst%20%E2%80%A2%20Curious%20Mind%20%E2%80%A2%20Problem%20Solver&descAlignY=58)
+![Header](https://capsule-render.vercel.app/api?type=shark&reversal=true&color=0:0A1045,50:6D28D9,100:0A1045&height=200&section=header&text=Suraj%20Chavan&fontSize=52&fontColor=ffffff&fontAlignY=36&desc=Data%20Analyst%20%E2%80%A2%20Business%20Analyst%20%E2%80%A2%20Curious%20Mind%20%E2%80%A2%20Problem%20Solver&descAlignY=58)
 
-![Footer](https://capsule-render.vercel.app/api?type=waving&reversal=true&color=0:310C19,50:6D171C,100:B65620&height=120&section=footer)
+![Footer](https://capsule-render.vercel.app/api?type=shark&reversal=true&color=0:0A1045,50:6D28D9,100:0A1045&height=120&section=footer)
 
 <details><summary>Code</summary>
 
 ```markdown
-![Header](https://capsule-render.vercel.app/api?type=waving&reversal=true&color=0:310C19,50:6D171C,100:B65620&height=200&section=header&text=Suraj%20Chavan&fontSize=52&fontColor=ffffff&fontAlignY=36&desc=Data%20Analyst%20%E2%80%A2%20Business%20Analyst%20%E2%80%A2%20Curious%20Mind%20%E2%80%A2%20Problem%20Solver&descAlignY=58)
+![Header](https://capsule-render.vercel.app/api?type=shark&reversal=true&color=0:0A1045,50:6D28D9,100:0A1045&height=200&section=header&text=Suraj%20Chavan&fontSize=52&fontColor=ffffff&fontAlignY=36&desc=Data%20Analyst%20%E2%80%A2%20Business%20Analyst%20%E2%80%A2%20Curious%20Mind%20%E2%80%A2%20Problem%20Solver&descAlignY=58)
 
-![Footer](https://capsule-render.vercel.app/api?type=waving&reversal=true&color=0:310C19,50:6D171C,100:B65620&height=120&section=footer)
+![Footer](https://capsule-render.vercel.app/api?type=shark&reversal=true&color=0:0A1045,50:6D28D9,100:0A1045&height=120&section=footer)
 ```
 
 </details>
 
-## 49. Wave
+## 49. Slice, violet centre
 
-![Header](https://capsule-render.vercel.app/api?type=wave&color=0:310C15,50:6D1C17,100:B66820&height=200&section=header&text=Suraj%20Chavan&fontSize=52&fontColor=ffffff&fontAlignY=36&desc=Data%20Analyst%20%E2%80%A2%20Business%20Analyst%20%E2%80%A2%20Curious%20Mind%20%E2%80%A2%20Problem%20Solver&descAlignY=58)
+![Header](https://capsule-render.vercel.app/api?type=slice&color=0:0A1045,50:6D28D9,100:0A1045&height=200&section=header&text=Suraj%20Chavan&fontSize=52&fontColor=ffffff&fontAlignY=36&desc=Data%20Analyst%20%E2%80%A2%20Business%20Analyst%20%E2%80%A2%20Curious%20Mind%20%E2%80%A2%20Problem%20Solver&descAlignY=58)
 
-![Footer](https://capsule-render.vercel.app/api?type=wave&color=0:310C15,50:6D1C17,100:B66820&height=120&section=footer)
+![Footer](https://capsule-render.vercel.app/api?type=slice&color=0:0A1045,50:6D28D9,100:0A1045&height=120&section=footer)
 
 <details><summary>Code</summary>
 
 ```markdown
-![Header](https://capsule-render.vercel.app/api?type=wave&color=0:310C15,50:6D1C17,100:B66820&height=200&section=header&text=Suraj%20Chavan&fontSize=52&fontColor=ffffff&fontAlignY=36&desc=Data%20Analyst%20%E2%80%A2%20Business%20Analyst%20%E2%80%A2%20Curious%20Mind%20%E2%80%A2%20Problem%20Solver&descAlignY=58)
+![Header](https://capsule-render.vercel.app/api?type=slice&color=0:0A1045,50:6D28D9,100:0A1045&height=200&section=header&text=Suraj%20Chavan&fontSize=52&fontColor=ffffff&fontAlignY=36&desc=Data%20Analyst%20%E2%80%A2%20Business%20Analyst%20%E2%80%A2%20Curious%20Mind%20%E2%80%A2%20Problem%20Solver&descAlignY=58)
 
-![Footer](https://capsule-render.vercel.app/api?type=wave&color=0:310C15,50:6D1C17,100:B66820&height=120&section=footer)
+![Footer](https://capsule-render.vercel.app/api?type=slice&color=0:0A1045,50:6D28D9,100:0A1045&height=120&section=footer)
 ```
 
 </details>
 
-## 50. Shark
+## 50. Slice, violet centre, mirrored
 
-![Header](https://capsule-render.vercel.app/api?type=shark&color=0:310C11,50:6D2717,100:B67A20&height=200&section=header&text=Suraj%20Chavan&fontSize=52&fontColor=ffffff&fontAlignY=36&desc=Data%20Analyst%20%E2%80%A2%20Business%20Analyst%20%E2%80%A2%20Curious%20Mind%20%E2%80%A2%20Problem%20Solver&descAlignY=58)
+![Header](https://capsule-render.vercel.app/api?type=slice&reversal=true&color=0:0A1045,50:6D28D9,100:0A1045&height=200&section=header&text=Suraj%20Chavan&fontSize=52&fontColor=ffffff&fontAlignY=36&desc=Data%20Analyst%20%E2%80%A2%20Business%20Analyst%20%E2%80%A2%20Curious%20Mind%20%E2%80%A2%20Problem%20Solver&descAlignY=58)
 
-![Footer](https://capsule-render.vercel.app/api?type=shark&color=0:310C11,50:6D2717,100:B67A20&height=120&section=footer)
+![Footer](https://capsule-render.vercel.app/api?type=slice&reversal=true&color=0:0A1045,50:6D28D9,100:0A1045&height=120&section=footer)
 
 <details><summary>Code</summary>
 
 ```markdown
-![Header](https://capsule-render.vercel.app/api?type=shark&color=0:310C11,50:6D2717,100:B67A20&height=200&section=header&text=Suraj%20Chavan&fontSize=52&fontColor=ffffff&fontAlignY=36&desc=Data%20Analyst%20%E2%80%A2%20Business%20Analyst%20%E2%80%A2%20Curious%20Mind%20%E2%80%A2%20Problem%20Solver&descAlignY=58)
+![Header](https://capsule-render.vercel.app/api?type=slice&reversal=true&color=0:0A1045,50:6D28D9,100:0A1045&height=200&section=header&text=Suraj%20Chavan&fontSize=52&fontColor=ffffff&fontAlignY=36&desc=Data%20Analyst%20%E2%80%A2%20Business%20Analyst%20%E2%80%A2%20Curious%20Mind%20%E2%80%A2%20Problem%20Solver&descAlignY=58)
 
-![Footer](https://capsule-render.vercel.app/api?type=shark&color=0:310C11,50:6D2717,100:B67A20&height=120&section=footer)
+![Footer](https://capsule-render.vercel.app/api?type=slice&reversal=true&color=0:0A1045,50:6D28D9,100:0A1045&height=120&section=footer)
+```
+
+</details>
+
+## 51. Soft, violet centre
+
+![Header](https://capsule-render.vercel.app/api?type=soft&color=0:0A1045,50:6D28D9,100:0A1045&height=200&section=header&text=Suraj%20Chavan&fontSize=52&fontColor=ffffff&fontAlignY=36&desc=Data%20Analyst%20%E2%80%A2%20Business%20Analyst%20%E2%80%A2%20Curious%20Mind%20%E2%80%A2%20Problem%20Solver&descAlignY=58)
+
+![Footer](https://capsule-render.vercel.app/api?type=soft&color=0:0A1045,50:6D28D9,100:0A1045&height=120&section=footer)
+
+<details><summary>Code</summary>
+
+```markdown
+![Header](https://capsule-render.vercel.app/api?type=soft&color=0:0A1045,50:6D28D9,100:0A1045&height=200&section=header&text=Suraj%20Chavan&fontSize=52&fontColor=ffffff&fontAlignY=36&desc=Data%20Analyst%20%E2%80%A2%20Business%20Analyst%20%E2%80%A2%20Curious%20Mind%20%E2%80%A2%20Problem%20Solver&descAlignY=58)
+
+![Footer](https://capsule-render.vercel.app/api?type=soft&color=0:0A1045,50:6D28D9,100:0A1045&height=120&section=footer)
+```
+
+</details>
+
+## 52. Soft, violet centre, mirrored
+
+![Header](https://capsule-render.vercel.app/api?type=soft&reversal=true&color=0:0A1045,50:6D28D9,100:0A1045&height=200&section=header&text=Suraj%20Chavan&fontSize=52&fontColor=ffffff&fontAlignY=36&desc=Data%20Analyst%20%E2%80%A2%20Business%20Analyst%20%E2%80%A2%20Curious%20Mind%20%E2%80%A2%20Problem%20Solver&descAlignY=58)
+
+![Footer](https://capsule-render.vercel.app/api?type=soft&reversal=true&color=0:0A1045,50:6D28D9,100:0A1045&height=120&section=footer)
+
+<details><summary>Code</summary>
+
+```markdown
+![Header](https://capsule-render.vercel.app/api?type=soft&reversal=true&color=0:0A1045,50:6D28D9,100:0A1045&height=200&section=header&text=Suraj%20Chavan&fontSize=52&fontColor=ffffff&fontAlignY=36&desc=Data%20Analyst%20%E2%80%A2%20Business%20Analyst%20%E2%80%A2%20Curious%20Mind%20%E2%80%A2%20Problem%20Solver&descAlignY=58)
+
+![Footer](https://capsule-render.vercel.app/api?type=soft&reversal=true&color=0:0A1045,50:6D28D9,100:0A1045&height=120&section=footer)
+```
+
+</details>
+
+## 53. Rounded, violet centre
+
+![Header](https://capsule-render.vercel.app/api?type=rounded&color=0:0A1045,50:6D28D9,100:0A1045&height=200&section=header&text=Suraj%20Chavan&fontSize=52&fontColor=ffffff&fontAlignY=36&desc=Data%20Analyst%20%E2%80%A2%20Business%20Analyst%20%E2%80%A2%20Curious%20Mind%20%E2%80%A2%20Problem%20Solver&descAlignY=58)
+
+![Footer](https://capsule-render.vercel.app/api?type=rounded&color=0:0A1045,50:6D28D9,100:0A1045&height=120&section=footer)
+
+<details><summary>Code</summary>
+
+```markdown
+![Header](https://capsule-render.vercel.app/api?type=rounded&color=0:0A1045,50:6D28D9,100:0A1045&height=200&section=header&text=Suraj%20Chavan&fontSize=52&fontColor=ffffff&fontAlignY=36&desc=Data%20Analyst%20%E2%80%A2%20Business%20Analyst%20%E2%80%A2%20Curious%20Mind%20%E2%80%A2%20Problem%20Solver&descAlignY=58)
+
+![Footer](https://capsule-render.vercel.app/api?type=rounded&color=0:0A1045,50:6D28D9,100:0A1045&height=120&section=footer)
+```
+
+</details>
+
+## 54. Rounded, violet centre, mirrored
+
+![Header](https://capsule-render.vercel.app/api?type=rounded&reversal=true&color=0:0A1045,50:6D28D9,100:0A1045&height=200&section=header&text=Suraj%20Chavan&fontSize=52&fontColor=ffffff&fontAlignY=36&desc=Data%20Analyst%20%E2%80%A2%20Business%20Analyst%20%E2%80%A2%20Curious%20Mind%20%E2%80%A2%20Problem%20Solver&descAlignY=58)
+
+![Footer](https://capsule-render.vercel.app/api?type=rounded&reversal=true&color=0:0A1045,50:6D28D9,100:0A1045&height=120&section=footer)
+
+<details><summary>Code</summary>
+
+```markdown
+![Header](https://capsule-render.vercel.app/api?type=rounded&reversal=true&color=0:0A1045,50:6D28D9,100:0A1045&height=200&section=header&text=Suraj%20Chavan&fontSize=52&fontColor=ffffff&fontAlignY=36&desc=Data%20Analyst%20%E2%80%A2%20Business%20Analyst%20%E2%80%A2%20Curious%20Mind%20%E2%80%A2%20Problem%20Solver&descAlignY=58)
+
+![Footer](https://capsule-render.vercel.app/api?type=rounded&reversal=true&color=0:0A1045,50:6D28D9,100:0A1045&height=120&section=footer)
+```
+
+</details>
+
+## 55. Rect, violet centre
+
+![Header](https://capsule-render.vercel.app/api?type=rect&color=0:0A1045,50:6D28D9,100:0A1045&height=200&section=header&text=Suraj%20Chavan&fontSize=52&fontColor=ffffff&fontAlignY=36&desc=Data%20Analyst%20%E2%80%A2%20Business%20Analyst%20%E2%80%A2%20Curious%20Mind%20%E2%80%A2%20Problem%20Solver&descAlignY=58)
+
+![Footer](https://capsule-render.vercel.app/api?type=rect&color=0:0A1045,50:6D28D9,100:0A1045&height=120&section=footer)
+
+<details><summary>Code</summary>
+
+```markdown
+![Header](https://capsule-render.vercel.app/api?type=rect&color=0:0A1045,50:6D28D9,100:0A1045&height=200&section=header&text=Suraj%20Chavan&fontSize=52&fontColor=ffffff&fontAlignY=36&desc=Data%20Analyst%20%E2%80%A2%20Business%20Analyst%20%E2%80%A2%20Curious%20Mind%20%E2%80%A2%20Problem%20Solver&descAlignY=58)
+
+![Footer](https://capsule-render.vercel.app/api?type=rect&color=0:0A1045,50:6D28D9,100:0A1045&height=120&section=footer)
+```
+
+</details>
+
+## 56. Rect, violet centre, mirrored
+
+![Header](https://capsule-render.vercel.app/api?type=rect&reversal=true&color=0:0A1045,50:6D28D9,100:0A1045&height=200&section=header&text=Suraj%20Chavan&fontSize=52&fontColor=ffffff&fontAlignY=36&desc=Data%20Analyst%20%E2%80%A2%20Business%20Analyst%20%E2%80%A2%20Curious%20Mind%20%E2%80%A2%20Problem%20Solver&descAlignY=58)
+
+![Footer](https://capsule-render.vercel.app/api?type=rect&reversal=true&color=0:0A1045,50:6D28D9,100:0A1045&height=120&section=footer)
+
+<details><summary>Code</summary>
+
+```markdown
+![Header](https://capsule-render.vercel.app/api?type=rect&reversal=true&color=0:0A1045,50:6D28D9,100:0A1045&height=200&section=header&text=Suraj%20Chavan&fontSize=52&fontColor=ffffff&fontAlignY=36&desc=Data%20Analyst%20%E2%80%A2%20Business%20Analyst%20%E2%80%A2%20Curious%20Mind%20%E2%80%A2%20Problem%20Solver&descAlignY=58)
+
+![Footer](https://capsule-render.vercel.app/api?type=rect&reversal=true&color=0:0A1045,50:6D28D9,100:0A1045&height=120&section=footer)
+```
+
+</details>
+
+## 57. Cylinder, violet centre
+
+![Header](https://capsule-render.vercel.app/api?type=cylinder&color=0:0A1045,50:6D28D9,100:0A1045&height=200&section=header&text=Suraj%20Chavan&fontSize=52&fontColor=ffffff&fontAlignY=36&desc=Data%20Analyst%20%E2%80%A2%20Business%20Analyst%20%E2%80%A2%20Curious%20Mind%20%E2%80%A2%20Problem%20Solver&descAlignY=58)
+
+![Footer](https://capsule-render.vercel.app/api?type=cylinder&color=0:0A1045,50:6D28D9,100:0A1045&height=120&section=footer)
+
+<details><summary>Code</summary>
+
+```markdown
+![Header](https://capsule-render.vercel.app/api?type=cylinder&color=0:0A1045,50:6D28D9,100:0A1045&height=200&section=header&text=Suraj%20Chavan&fontSize=52&fontColor=ffffff&fontAlignY=36&desc=Data%20Analyst%20%E2%80%A2%20Business%20Analyst%20%E2%80%A2%20Curious%20Mind%20%E2%80%A2%20Problem%20Solver&descAlignY=58)
+
+![Footer](https://capsule-render.vercel.app/api?type=cylinder&color=0:0A1045,50:6D28D9,100:0A1045&height=120&section=footer)
+```
+
+</details>
+
+## 58. Cylinder, violet centre, mirrored
+
+![Header](https://capsule-render.vercel.app/api?type=cylinder&reversal=true&color=0:0A1045,50:6D28D9,100:0A1045&height=200&section=header&text=Suraj%20Chavan&fontSize=52&fontColor=ffffff&fontAlignY=36&desc=Data%20Analyst%20%E2%80%A2%20Business%20Analyst%20%E2%80%A2%20Curious%20Mind%20%E2%80%A2%20Problem%20Solver&descAlignY=58)
+
+![Footer](https://capsule-render.vercel.app/api?type=cylinder&reversal=true&color=0:0A1045,50:6D28D9,100:0A1045&height=120&section=footer)
+
+<details><summary>Code</summary>
+
+```markdown
+![Header](https://capsule-render.vercel.app/api?type=cylinder&reversal=true&color=0:0A1045,50:6D28D9,100:0A1045&height=200&section=header&text=Suraj%20Chavan&fontSize=52&fontColor=ffffff&fontAlignY=36&desc=Data%20Analyst%20%E2%80%A2%20Business%20Analyst%20%E2%80%A2%20Curious%20Mind%20%E2%80%A2%20Problem%20Solver&descAlignY=58)
+
+![Footer](https://capsule-render.vercel.app/api?type=cylinder&reversal=true&color=0:0A1045,50:6D28D9,100:0A1045&height=120&section=footer)
+```
+
+</details>
+
+## 59. Venom, violet centre
+
+![Header](https://capsule-render.vercel.app/api?type=venom&color=0:0A1045,50:6D28D9,100:0A1045&height=200&section=header&text=Suraj%20Chavan&fontSize=52&fontColor=ffffff&fontAlignY=36&desc=Data%20Analyst%20%E2%80%A2%20Business%20Analyst%20%E2%80%A2%20Curious%20Mind%20%E2%80%A2%20Problem%20Solver&descAlignY=58)
+
+![Footer](https://capsule-render.vercel.app/api?type=venom&color=0:0A1045,50:6D28D9,100:0A1045&height=120&section=footer)
+
+<details><summary>Code</summary>
+
+```markdown
+![Header](https://capsule-render.vercel.app/api?type=venom&color=0:0A1045,50:6D28D9,100:0A1045&height=200&section=header&text=Suraj%20Chavan&fontSize=52&fontColor=ffffff&fontAlignY=36&desc=Data%20Analyst%20%E2%80%A2%20Business%20Analyst%20%E2%80%A2%20Curious%20Mind%20%E2%80%A2%20Problem%20Solver&descAlignY=58)
+
+![Footer](https://capsule-render.vercel.app/api?type=venom&color=0:0A1045,50:6D28D9,100:0A1045&height=120&section=footer)
+```
+
+</details>
+
+## 60. Venom, violet centre, mirrored
+
+![Header](https://capsule-render.vercel.app/api?type=venom&reversal=true&color=0:0A1045,50:6D28D9,100:0A1045&height=200&section=header&text=Suraj%20Chavan&fontSize=52&fontColor=ffffff&fontAlignY=36&desc=Data%20Analyst%20%E2%80%A2%20Business%20Analyst%20%E2%80%A2%20Curious%20Mind%20%E2%80%A2%20Problem%20Solver&descAlignY=58)
+
+![Footer](https://capsule-render.vercel.app/api?type=venom&reversal=true&color=0:0A1045,50:6D28D9,100:0A1045&height=120&section=footer)
+
+<details><summary>Code</summary>
+
+```markdown
+![Header](https://capsule-render.vercel.app/api?type=venom&reversal=true&color=0:0A1045,50:6D28D9,100:0A1045&height=200&section=header&text=Suraj%20Chavan&fontSize=52&fontColor=ffffff&fontAlignY=36&desc=Data%20Analyst%20%E2%80%A2%20Business%20Analyst%20%E2%80%A2%20Curious%20Mind%20%E2%80%A2%20Problem%20Solver&descAlignY=58)
+
+![Footer](https://capsule-render.vercel.app/api?type=venom&reversal=true&color=0:0A1045,50:6D28D9,100:0A1045&height=120&section=footer)
+```
+
+</details>
+
+## 61. Waving, blue centre
+
+![Header](https://capsule-render.vercel.app/api?type=waving&color=0:3B0764,50:1E3A8A,100:3B0764&height=200&section=header&text=Suraj%20Chavan&fontSize=52&fontColor=ffffff&fontAlignY=36&desc=Data%20Analyst%20%E2%80%A2%20Business%20Analyst%20%E2%80%A2%20Curious%20Mind%20%E2%80%A2%20Problem%20Solver&descAlignY=58)
+
+![Footer](https://capsule-render.vercel.app/api?type=waving&color=0:3B0764,50:1E3A8A,100:3B0764&height=120&section=footer)
+
+<details><summary>Code</summary>
+
+```markdown
+![Header](https://capsule-render.vercel.app/api?type=waving&color=0:3B0764,50:1E3A8A,100:3B0764&height=200&section=header&text=Suraj%20Chavan&fontSize=52&fontColor=ffffff&fontAlignY=36&desc=Data%20Analyst%20%E2%80%A2%20Business%20Analyst%20%E2%80%A2%20Curious%20Mind%20%E2%80%A2%20Problem%20Solver&descAlignY=58)
+
+![Footer](https://capsule-render.vercel.app/api?type=waving&color=0:3B0764,50:1E3A8A,100:3B0764&height=120&section=footer)
+```
+
+</details>
+
+## 62. Waving, blue centre, mirrored
+
+![Header](https://capsule-render.vercel.app/api?type=waving&reversal=true&color=0:3B0764,50:1E3A8A,100:3B0764&height=200&section=header&text=Suraj%20Chavan&fontSize=52&fontColor=ffffff&fontAlignY=36&desc=Data%20Analyst%20%E2%80%A2%20Business%20Analyst%20%E2%80%A2%20Curious%20Mind%20%E2%80%A2%20Problem%20Solver&descAlignY=58)
+
+![Footer](https://capsule-render.vercel.app/api?type=waving&reversal=true&color=0:3B0764,50:1E3A8A,100:3B0764&height=120&section=footer)
+
+<details><summary>Code</summary>
+
+```markdown
+![Header](https://capsule-render.vercel.app/api?type=waving&reversal=true&color=0:3B0764,50:1E3A8A,100:3B0764&height=200&section=header&text=Suraj%20Chavan&fontSize=52&fontColor=ffffff&fontAlignY=36&desc=Data%20Analyst%20%E2%80%A2%20Business%20Analyst%20%E2%80%A2%20Curious%20Mind%20%E2%80%A2%20Problem%20Solver&descAlignY=58)
+
+![Footer](https://capsule-render.vercel.app/api?type=waving&reversal=true&color=0:3B0764,50:1E3A8A,100:3B0764&height=120&section=footer)
+```
+
+</details>
+
+## 63. Wave, blue centre
+
+![Header](https://capsule-render.vercel.app/api?type=wave&color=0:3B0764,50:1E3A8A,100:3B0764&height=200&section=header&text=Suraj%20Chavan&fontSize=52&fontColor=ffffff&fontAlignY=36&desc=Data%20Analyst%20%E2%80%A2%20Business%20Analyst%20%E2%80%A2%20Curious%20Mind%20%E2%80%A2%20Problem%20Solver&descAlignY=58)
+
+![Footer](https://capsule-render.vercel.app/api?type=wave&color=0:3B0764,50:1E3A8A,100:3B0764&height=120&section=footer)
+
+<details><summary>Code</summary>
+
+```markdown
+![Header](https://capsule-render.vercel.app/api?type=wave&color=0:3B0764,50:1E3A8A,100:3B0764&height=200&section=header&text=Suraj%20Chavan&fontSize=52&fontColor=ffffff&fontAlignY=36&desc=Data%20Analyst%20%E2%80%A2%20Business%20Analyst%20%E2%80%A2%20Curious%20Mind%20%E2%80%A2%20Problem%20Solver&descAlignY=58)
+
+![Footer](https://capsule-render.vercel.app/api?type=wave&color=0:3B0764,50:1E3A8A,100:3B0764&height=120&section=footer)
+```
+
+</details>
+
+## 64. Wave, blue centre, mirrored
+
+![Header](https://capsule-render.vercel.app/api?type=wave&reversal=true&color=0:3B0764,50:1E3A8A,100:3B0764&height=200&section=header&text=Suraj%20Chavan&fontSize=52&fontColor=ffffff&fontAlignY=36&desc=Data%20Analyst%20%E2%80%A2%20Business%20Analyst%20%E2%80%A2%20Curious%20Mind%20%E2%80%A2%20Problem%20Solver&descAlignY=58)
+
+![Footer](https://capsule-render.vercel.app/api?type=wave&reversal=true&color=0:3B0764,50:1E3A8A,100:3B0764&height=120&section=footer)
+
+<details><summary>Code</summary>
+
+```markdown
+![Header](https://capsule-render.vercel.app/api?type=wave&reversal=true&color=0:3B0764,50:1E3A8A,100:3B0764&height=200&section=header&text=Suraj%20Chavan&fontSize=52&fontColor=ffffff&fontAlignY=36&desc=Data%20Analyst%20%E2%80%A2%20Business%20Analyst%20%E2%80%A2%20Curious%20Mind%20%E2%80%A2%20Problem%20Solver&descAlignY=58)
+
+![Footer](https://capsule-render.vercel.app/api?type=wave&reversal=true&color=0:3B0764,50:1E3A8A,100:3B0764&height=120&section=footer)
+```
+
+</details>
+
+## 65. Egg, blue centre
+
+![Header](https://capsule-render.vercel.app/api?type=egg&color=0:3B0764,50:1E3A8A,100:3B0764&height=200&section=header&text=Suraj%20Chavan&fontSize=52&fontColor=ffffff&fontAlignY=36&desc=Data%20Analyst%20%E2%80%A2%20Business%20Analyst%20%E2%80%A2%20Curious%20Mind%20%E2%80%A2%20Problem%20Solver&descAlignY=58)
+
+![Footer](https://capsule-render.vercel.app/api?type=egg&color=0:3B0764,50:1E3A8A,100:3B0764&height=120&section=footer)
+
+<details><summary>Code</summary>
+
+```markdown
+![Header](https://capsule-render.vercel.app/api?type=egg&color=0:3B0764,50:1E3A8A,100:3B0764&height=200&section=header&text=Suraj%20Chavan&fontSize=52&fontColor=ffffff&fontAlignY=36&desc=Data%20Analyst%20%E2%80%A2%20Business%20Analyst%20%E2%80%A2%20Curious%20Mind%20%E2%80%A2%20Problem%20Solver&descAlignY=58)
+
+![Footer](https://capsule-render.vercel.app/api?type=egg&color=0:3B0764,50:1E3A8A,100:3B0764&height=120&section=footer)
+```
+
+</details>
+
+## 66. Egg, blue centre, mirrored
+
+![Header](https://capsule-render.vercel.app/api?type=egg&reversal=true&color=0:3B0764,50:1E3A8A,100:3B0764&height=200&section=header&text=Suraj%20Chavan&fontSize=52&fontColor=ffffff&fontAlignY=36&desc=Data%20Analyst%20%E2%80%A2%20Business%20Analyst%20%E2%80%A2%20Curious%20Mind%20%E2%80%A2%20Problem%20Solver&descAlignY=58)
+
+![Footer](https://capsule-render.vercel.app/api?type=egg&reversal=true&color=0:3B0764,50:1E3A8A,100:3B0764&height=120&section=footer)
+
+<details><summary>Code</summary>
+
+```markdown
+![Header](https://capsule-render.vercel.app/api?type=egg&reversal=true&color=0:3B0764,50:1E3A8A,100:3B0764&height=200&section=header&text=Suraj%20Chavan&fontSize=52&fontColor=ffffff&fontAlignY=36&desc=Data%20Analyst%20%E2%80%A2%20Business%20Analyst%20%E2%80%A2%20Curious%20Mind%20%E2%80%A2%20Problem%20Solver&descAlignY=58)
+
+![Footer](https://capsule-render.vercel.app/api?type=egg&reversal=true&color=0:3B0764,50:1E3A8A,100:3B0764&height=120&section=footer)
+```
+
+</details>
+
+## 67. Shark, blue centre
+
+![Header](https://capsule-render.vercel.app/api?type=shark&color=0:3B0764,50:1E3A8A,100:3B0764&height=200&section=header&text=Suraj%20Chavan&fontSize=52&fontColor=ffffff&fontAlignY=36&desc=Data%20Analyst%20%E2%80%A2%20Business%20Analyst%20%E2%80%A2%20Curious%20Mind%20%E2%80%A2%20Problem%20Solver&descAlignY=58)
+
+![Footer](https://capsule-render.vercel.app/api?type=shark&color=0:3B0764,50:1E3A8A,100:3B0764&height=120&section=footer)
+
+<details><summary>Code</summary>
+
+```markdown
+![Header](https://capsule-render.vercel.app/api?type=shark&color=0:3B0764,50:1E3A8A,100:3B0764&height=200&section=header&text=Suraj%20Chavan&fontSize=52&fontColor=ffffff&fontAlignY=36&desc=Data%20Analyst%20%E2%80%A2%20Business%20Analyst%20%E2%80%A2%20Curious%20Mind%20%E2%80%A2%20Problem%20Solver&descAlignY=58)
+
+![Footer](https://capsule-render.vercel.app/api?type=shark&color=0:3B0764,50:1E3A8A,100:3B0764&height=120&section=footer)
+```
+
+</details>
+
+## 68. Shark, blue centre, mirrored
+
+![Header](https://capsule-render.vercel.app/api?type=shark&reversal=true&color=0:3B0764,50:1E3A8A,100:3B0764&height=200&section=header&text=Suraj%20Chavan&fontSize=52&fontColor=ffffff&fontAlignY=36&desc=Data%20Analyst%20%E2%80%A2%20Business%20Analyst%20%E2%80%A2%20Curious%20Mind%20%E2%80%A2%20Problem%20Solver&descAlignY=58)
+
+![Footer](https://capsule-render.vercel.app/api?type=shark&reversal=true&color=0:3B0764,50:1E3A8A,100:3B0764&height=120&section=footer)
+
+<details><summary>Code</summary>
+
+```markdown
+![Header](https://capsule-render.vercel.app/api?type=shark&reversal=true&color=0:3B0764,50:1E3A8A,100:3B0764&height=200&section=header&text=Suraj%20Chavan&fontSize=52&fontColor=ffffff&fontAlignY=36&desc=Data%20Analyst%20%E2%80%A2%20Business%20Analyst%20%E2%80%A2%20Curious%20Mind%20%E2%80%A2%20Problem%20Solver&descAlignY=58)
+
+![Footer](https://capsule-render.vercel.app/api?type=shark&reversal=true&color=0:3B0764,50:1E3A8A,100:3B0764&height=120&section=footer)
+```
+
+</details>
+
+## 69. Slice, blue centre
+
+![Header](https://capsule-render.vercel.app/api?type=slice&color=0:3B0764,50:1E3A8A,100:3B0764&height=200&section=header&text=Suraj%20Chavan&fontSize=52&fontColor=ffffff&fontAlignY=36&desc=Data%20Analyst%20%E2%80%A2%20Business%20Analyst%20%E2%80%A2%20Curious%20Mind%20%E2%80%A2%20Problem%20Solver&descAlignY=58)
+
+![Footer](https://capsule-render.vercel.app/api?type=slice&color=0:3B0764,50:1E3A8A,100:3B0764&height=120&section=footer)
+
+<details><summary>Code</summary>
+
+```markdown
+![Header](https://capsule-render.vercel.app/api?type=slice&color=0:3B0764,50:1E3A8A,100:3B0764&height=200&section=header&text=Suraj%20Chavan&fontSize=52&fontColor=ffffff&fontAlignY=36&desc=Data%20Analyst%20%E2%80%A2%20Business%20Analyst%20%E2%80%A2%20Curious%20Mind%20%E2%80%A2%20Problem%20Solver&descAlignY=58)
+
+![Footer](https://capsule-render.vercel.app/api?type=slice&color=0:3B0764,50:1E3A8A,100:3B0764&height=120&section=footer)
+```
+
+</details>
+
+## 70. Slice, blue centre, mirrored
+
+![Header](https://capsule-render.vercel.app/api?type=slice&reversal=true&color=0:3B0764,50:1E3A8A,100:3B0764&height=200&section=header&text=Suraj%20Chavan&fontSize=52&fontColor=ffffff&fontAlignY=36&desc=Data%20Analyst%20%E2%80%A2%20Business%20Analyst%20%E2%80%A2%20Curious%20Mind%20%E2%80%A2%20Problem%20Solver&descAlignY=58)
+
+![Footer](https://capsule-render.vercel.app/api?type=slice&reversal=true&color=0:3B0764,50:1E3A8A,100:3B0764&height=120&section=footer)
+
+<details><summary>Code</summary>
+
+```markdown
+![Header](https://capsule-render.vercel.app/api?type=slice&reversal=true&color=0:3B0764,50:1E3A8A,100:3B0764&height=200&section=header&text=Suraj%20Chavan&fontSize=52&fontColor=ffffff&fontAlignY=36&desc=Data%20Analyst%20%E2%80%A2%20Business%20Analyst%20%E2%80%A2%20Curious%20Mind%20%E2%80%A2%20Problem%20Solver&descAlignY=58)
+
+![Footer](https://capsule-render.vercel.app/api?type=slice&reversal=true&color=0:3B0764,50:1E3A8A,100:3B0764&height=120&section=footer)
+```
+
+</details>
+
+## 71. Soft, blue centre
+
+![Header](https://capsule-render.vercel.app/api?type=soft&color=0:3B0764,50:1E3A8A,100:3B0764&height=200&section=header&text=Suraj%20Chavan&fontSize=52&fontColor=ffffff&fontAlignY=36&desc=Data%20Analyst%20%E2%80%A2%20Business%20Analyst%20%E2%80%A2%20Curious%20Mind%20%E2%80%A2%20Problem%20Solver&descAlignY=58)
+
+![Footer](https://capsule-render.vercel.app/api?type=soft&color=0:3B0764,50:1E3A8A,100:3B0764&height=120&section=footer)
+
+<details><summary>Code</summary>
+
+```markdown
+![Header](https://capsule-render.vercel.app/api?type=soft&color=0:3B0764,50:1E3A8A,100:3B0764&height=200&section=header&text=Suraj%20Chavan&fontSize=52&fontColor=ffffff&fontAlignY=36&desc=Data%20Analyst%20%E2%80%A2%20Business%20Analyst%20%E2%80%A2%20Curious%20Mind%20%E2%80%A2%20Problem%20Solver&descAlignY=58)
+
+![Footer](https://capsule-render.vercel.app/api?type=soft&color=0:3B0764,50:1E3A8A,100:3B0764&height=120&section=footer)
+```
+
+</details>
+
+## 72. Soft, blue centre, mirrored
+
+![Header](https://capsule-render.vercel.app/api?type=soft&reversal=true&color=0:3B0764,50:1E3A8A,100:3B0764&height=200&section=header&text=Suraj%20Chavan&fontSize=52&fontColor=ffffff&fontAlignY=36&desc=Data%20Analyst%20%E2%80%A2%20Business%20Analyst%20%E2%80%A2%20Curious%20Mind%20%E2%80%A2%20Problem%20Solver&descAlignY=58)
+
+![Footer](https://capsule-render.vercel.app/api?type=soft&reversal=true&color=0:3B0764,50:1E3A8A,100:3B0764&height=120&section=footer)
+
+<details><summary>Code</summary>
+
+```markdown
+![Header](https://capsule-render.vercel.app/api?type=soft&reversal=true&color=0:3B0764,50:1E3A8A,100:3B0764&height=200&section=header&text=Suraj%20Chavan&fontSize=52&fontColor=ffffff&fontAlignY=36&desc=Data%20Analyst%20%E2%80%A2%20Business%20Analyst%20%E2%80%A2%20Curious%20Mind%20%E2%80%A2%20Problem%20Solver&descAlignY=58)
+
+![Footer](https://capsule-render.vercel.app/api?type=soft&reversal=true&color=0:3B0764,50:1E3A8A,100:3B0764&height=120&section=footer)
+```
+
+</details>
+
+## 73. Rounded, blue centre
+
+![Header](https://capsule-render.vercel.app/api?type=rounded&color=0:3B0764,50:1E3A8A,100:3B0764&height=200&section=header&text=Suraj%20Chavan&fontSize=52&fontColor=ffffff&fontAlignY=36&desc=Data%20Analyst%20%E2%80%A2%20Business%20Analyst%20%E2%80%A2%20Curious%20Mind%20%E2%80%A2%20Problem%20Solver&descAlignY=58)
+
+![Footer](https://capsule-render.vercel.app/api?type=rounded&color=0:3B0764,50:1E3A8A,100:3B0764&height=120&section=footer)
+
+<details><summary>Code</summary>
+
+```markdown
+![Header](https://capsule-render.vercel.app/api?type=rounded&color=0:3B0764,50:1E3A8A,100:3B0764&height=200&section=header&text=Suraj%20Chavan&fontSize=52&fontColor=ffffff&fontAlignY=36&desc=Data%20Analyst%20%E2%80%A2%20Business%20Analyst%20%E2%80%A2%20Curious%20Mind%20%E2%80%A2%20Problem%20Solver&descAlignY=58)
+
+![Footer](https://capsule-render.vercel.app/api?type=rounded&color=0:3B0764,50:1E3A8A,100:3B0764&height=120&section=footer)
+```
+
+</details>
+
+## 74. Rounded, blue centre, mirrored
+
+![Header](https://capsule-render.vercel.app/api?type=rounded&reversal=true&color=0:3B0764,50:1E3A8A,100:3B0764&height=200&section=header&text=Suraj%20Chavan&fontSize=52&fontColor=ffffff&fontAlignY=36&desc=Data%20Analyst%20%E2%80%A2%20Business%20Analyst%20%E2%80%A2%20Curious%20Mind%20%E2%80%A2%20Problem%20Solver&descAlignY=58)
+
+![Footer](https://capsule-render.vercel.app/api?type=rounded&reversal=true&color=0:3B0764,50:1E3A8A,100:3B0764&height=120&section=footer)
+
+<details><summary>Code</summary>
+
+```markdown
+![Header](https://capsule-render.vercel.app/api?type=rounded&reversal=true&color=0:3B0764,50:1E3A8A,100:3B0764&height=200&section=header&text=Suraj%20Chavan&fontSize=52&fontColor=ffffff&fontAlignY=36&desc=Data%20Analyst%20%E2%80%A2%20Business%20Analyst%20%E2%80%A2%20Curious%20Mind%20%E2%80%A2%20Problem%20Solver&descAlignY=58)
+
+![Footer](https://capsule-render.vercel.app/api?type=rounded&reversal=true&color=0:3B0764,50:1E3A8A,100:3B0764&height=120&section=footer)
+```
+
+</details>
+
+## 75. Rect, blue centre
+
+![Header](https://capsule-render.vercel.app/api?type=rect&color=0:3B0764,50:1E3A8A,100:3B0764&height=200&section=header&text=Suraj%20Chavan&fontSize=52&fontColor=ffffff&fontAlignY=36&desc=Data%20Analyst%20%E2%80%A2%20Business%20Analyst%20%E2%80%A2%20Curious%20Mind%20%E2%80%A2%20Problem%20Solver&descAlignY=58)
+
+![Footer](https://capsule-render.vercel.app/api?type=rect&color=0:3B0764,50:1E3A8A,100:3B0764&height=120&section=footer)
+
+<details><summary>Code</summary>
+
+```markdown
+![Header](https://capsule-render.vercel.app/api?type=rect&color=0:3B0764,50:1E3A8A,100:3B0764&height=200&section=header&text=Suraj%20Chavan&fontSize=52&fontColor=ffffff&fontAlignY=36&desc=Data%20Analyst%20%E2%80%A2%20Business%20Analyst%20%E2%80%A2%20Curious%20Mind%20%E2%80%A2%20Problem%20Solver&descAlignY=58)
+
+![Footer](https://capsule-render.vercel.app/api?type=rect&color=0:3B0764,50:1E3A8A,100:3B0764&height=120&section=footer)
+```
+
+</details>
+
+## 76. Rect, blue centre, mirrored
+
+![Header](https://capsule-render.vercel.app/api?type=rect&reversal=true&color=0:3B0764,50:1E3A8A,100:3B0764&height=200&section=header&text=Suraj%20Chavan&fontSize=52&fontColor=ffffff&fontAlignY=36&desc=Data%20Analyst%20%E2%80%A2%20Business%20Analyst%20%E2%80%A2%20Curious%20Mind%20%E2%80%A2%20Problem%20Solver&descAlignY=58)
+
+![Footer](https://capsule-render.vercel.app/api?type=rect&reversal=true&color=0:3B0764,50:1E3A8A,100:3B0764&height=120&section=footer)
+
+<details><summary>Code</summary>
+
+```markdown
+![Header](https://capsule-render.vercel.app/api?type=rect&reversal=true&color=0:3B0764,50:1E3A8A,100:3B0764&height=200&section=header&text=Suraj%20Chavan&fontSize=52&fontColor=ffffff&fontAlignY=36&desc=Data%20Analyst%20%E2%80%A2%20Business%20Analyst%20%E2%80%A2%20Curious%20Mind%20%E2%80%A2%20Problem%20Solver&descAlignY=58)
+
+![Footer](https://capsule-render.vercel.app/api?type=rect&reversal=true&color=0:3B0764,50:1E3A8A,100:3B0764&height=120&section=footer)
+```
+
+</details>
+
+## 77. Cylinder, blue centre
+
+![Header](https://capsule-render.vercel.app/api?type=cylinder&color=0:3B0764,50:1E3A8A,100:3B0764&height=200&section=header&text=Suraj%20Chavan&fontSize=52&fontColor=ffffff&fontAlignY=36&desc=Data%20Analyst%20%E2%80%A2%20Business%20Analyst%20%E2%80%A2%20Curious%20Mind%20%E2%80%A2%20Problem%20Solver&descAlignY=58)
+
+![Footer](https://capsule-render.vercel.app/api?type=cylinder&color=0:3B0764,50:1E3A8A,100:3B0764&height=120&section=footer)
+
+<details><summary>Code</summary>
+
+```markdown
+![Header](https://capsule-render.vercel.app/api?type=cylinder&color=0:3B0764,50:1E3A8A,100:3B0764&height=200&section=header&text=Suraj%20Chavan&fontSize=52&fontColor=ffffff&fontAlignY=36&desc=Data%20Analyst%20%E2%80%A2%20Business%20Analyst%20%E2%80%A2%20Curious%20Mind%20%E2%80%A2%20Problem%20Solver&descAlignY=58)
+
+![Footer](https://capsule-render.vercel.app/api?type=cylinder&color=0:3B0764,50:1E3A8A,100:3B0764&height=120&section=footer)
+```
+
+</details>
+
+## 78. Cylinder, blue centre, mirrored
+
+![Header](https://capsule-render.vercel.app/api?type=cylinder&reversal=true&color=0:3B0764,50:1E3A8A,100:3B0764&height=200&section=header&text=Suraj%20Chavan&fontSize=52&fontColor=ffffff&fontAlignY=36&desc=Data%20Analyst%20%E2%80%A2%20Business%20Analyst%20%E2%80%A2%20Curious%20Mind%20%E2%80%A2%20Problem%20Solver&descAlignY=58)
+
+![Footer](https://capsule-render.vercel.app/api?type=cylinder&reversal=true&color=0:3B0764,50:1E3A8A,100:3B0764&height=120&section=footer)
+
+<details><summary>Code</summary>
+
+```markdown
+![Header](https://capsule-render.vercel.app/api?type=cylinder&reversal=true&color=0:3B0764,50:1E3A8A,100:3B0764&height=200&section=header&text=Suraj%20Chavan&fontSize=52&fontColor=ffffff&fontAlignY=36&desc=Data%20Analyst%20%E2%80%A2%20Business%20Analyst%20%E2%80%A2%20Curious%20Mind%20%E2%80%A2%20Problem%20Solver&descAlignY=58)
+
+![Footer](https://capsule-render.vercel.app/api?type=cylinder&reversal=true&color=0:3B0764,50:1E3A8A,100:3B0764&height=120&section=footer)
+```
+
+</details>
+
+## 79. Venom, blue centre
+
+![Header](https://capsule-render.vercel.app/api?type=venom&color=0:3B0764,50:1E3A8A,100:3B0764&height=200&section=header&text=Suraj%20Chavan&fontSize=52&fontColor=ffffff&fontAlignY=36&desc=Data%20Analyst%20%E2%80%A2%20Business%20Analyst%20%E2%80%A2%20Curious%20Mind%20%E2%80%A2%20Problem%20Solver&descAlignY=58)
+
+![Footer](https://capsule-render.vercel.app/api?type=venom&color=0:3B0764,50:1E3A8A,100:3B0764&height=120&section=footer)
+
+<details><summary>Code</summary>
+
+```markdown
+![Header](https://capsule-render.vercel.app/api?type=venom&color=0:3B0764,50:1E3A8A,100:3B0764&height=200&section=header&text=Suraj%20Chavan&fontSize=52&fontColor=ffffff&fontAlignY=36&desc=Data%20Analyst%20%E2%80%A2%20Business%20Analyst%20%E2%80%A2%20Curious%20Mind%20%E2%80%A2%20Problem%20Solver&descAlignY=58)
+
+![Footer](https://capsule-render.vercel.app/api?type=venom&color=0:3B0764,50:1E3A8A,100:3B0764&height=120&section=footer)
+```
+
+</details>
+
+## 80. Venom, blue centre, mirrored
+
+![Header](https://capsule-render.vercel.app/api?type=venom&reversal=true&color=0:3B0764,50:1E3A8A,100:3B0764&height=200&section=header&text=Suraj%20Chavan&fontSize=52&fontColor=ffffff&fontAlignY=36&desc=Data%20Analyst%20%E2%80%A2%20Business%20Analyst%20%E2%80%A2%20Curious%20Mind%20%E2%80%A2%20Problem%20Solver&descAlignY=58)
+
+![Footer](https://capsule-render.vercel.app/api?type=venom&reversal=true&color=0:3B0764,50:1E3A8A,100:3B0764&height=120&section=footer)
+
+<details><summary>Code</summary>
+
+```markdown
+![Header](https://capsule-render.vercel.app/api?type=venom&reversal=true&color=0:3B0764,50:1E3A8A,100:3B0764&height=200&section=header&text=Suraj%20Chavan&fontSize=52&fontColor=ffffff&fontAlignY=36&desc=Data%20Analyst%20%E2%80%A2%20Business%20Analyst%20%E2%80%A2%20Curious%20Mind%20%E2%80%A2%20Problem%20Solver&descAlignY=58)
+
+![Footer](https://capsule-render.vercel.app/api?type=venom&reversal=true&color=0:3B0764,50:1E3A8A,100:3B0764&height=120&section=footer)
+```
+
+</details>
+
+## 81. Waving, layered indigo
+
+![Header](https://capsule-render.vercel.app/api?type=waving&color=0:020A3A,35:1E1B7A,70:4C1D95,100:7C3AED&height=200&section=header&text=Suraj%20Chavan&fontSize=52&fontColor=ffffff&fontAlignY=36&desc=Data%20Analyst%20%E2%80%A2%20Business%20Analyst%20%E2%80%A2%20Curious%20Mind%20%E2%80%A2%20Problem%20Solver&descAlignY=58)
+
+![Footer](https://capsule-render.vercel.app/api?type=waving&color=0:020A3A,35:1E1B7A,70:4C1D95,100:7C3AED&height=120&section=footer)
+
+<details><summary>Code</summary>
+
+```markdown
+![Header](https://capsule-render.vercel.app/api?type=waving&color=0:020A3A,35:1E1B7A,70:4C1D95,100:7C3AED&height=200&section=header&text=Suraj%20Chavan&fontSize=52&fontColor=ffffff&fontAlignY=36&desc=Data%20Analyst%20%E2%80%A2%20Business%20Analyst%20%E2%80%A2%20Curious%20Mind%20%E2%80%A2%20Problem%20Solver&descAlignY=58)
+
+![Footer](https://capsule-render.vercel.app/api?type=waving&color=0:020A3A,35:1E1B7A,70:4C1D95,100:7C3AED&height=120&section=footer)
+```
+
+</details>
+
+## 82. Waving, layered indigo, mirrored
+
+![Header](https://capsule-render.vercel.app/api?type=waving&reversal=true&color=0:020A3A,35:1E1B7A,70:4C1D95,100:7C3AED&height=200&section=header&text=Suraj%20Chavan&fontSize=52&fontColor=ffffff&fontAlignY=36&desc=Data%20Analyst%20%E2%80%A2%20Business%20Analyst%20%E2%80%A2%20Curious%20Mind%20%E2%80%A2%20Problem%20Solver&descAlignY=58)
+
+![Footer](https://capsule-render.vercel.app/api?type=waving&reversal=true&color=0:020A3A,35:1E1B7A,70:4C1D95,100:7C3AED&height=120&section=footer)
+
+<details><summary>Code</summary>
+
+```markdown
+![Header](https://capsule-render.vercel.app/api?type=waving&reversal=true&color=0:020A3A,35:1E1B7A,70:4C1D95,100:7C3AED&height=200&section=header&text=Suraj%20Chavan&fontSize=52&fontColor=ffffff&fontAlignY=36&desc=Data%20Analyst%20%E2%80%A2%20Business%20Analyst%20%E2%80%A2%20Curious%20Mind%20%E2%80%A2%20Problem%20Solver&descAlignY=58)
+
+![Footer](https://capsule-render.vercel.app/api?type=waving&reversal=true&color=0:020A3A,35:1E1B7A,70:4C1D95,100:7C3AED&height=120&section=footer)
+```
+
+</details>
+
+## 83. Wave, layered indigo
+
+![Header](https://capsule-render.vercel.app/api?type=wave&color=0:020A3A,35:1E1B7A,70:4C1D95,100:7C3AED&height=200&section=header&text=Suraj%20Chavan&fontSize=52&fontColor=ffffff&fontAlignY=36&desc=Data%20Analyst%20%E2%80%A2%20Business%20Analyst%20%E2%80%A2%20Curious%20Mind%20%E2%80%A2%20Problem%20Solver&descAlignY=58)
+
+![Footer](https://capsule-render.vercel.app/api?type=wave&color=0:020A3A,35:1E1B7A,70:4C1D95,100:7C3AED&height=120&section=footer)
+
+<details><summary>Code</summary>
+
+```markdown
+![Header](https://capsule-render.vercel.app/api?type=wave&color=0:020A3A,35:1E1B7A,70:4C1D95,100:7C3AED&height=200&section=header&text=Suraj%20Chavan&fontSize=52&fontColor=ffffff&fontAlignY=36&desc=Data%20Analyst%20%E2%80%A2%20Business%20Analyst%20%E2%80%A2%20Curious%20Mind%20%E2%80%A2%20Problem%20Solver&descAlignY=58)
+
+![Footer](https://capsule-render.vercel.app/api?type=wave&color=0:020A3A,35:1E1B7A,70:4C1D95,100:7C3AED&height=120&section=footer)
+```
+
+</details>
+
+## 84. Wave, layered indigo, mirrored
+
+![Header](https://capsule-render.vercel.app/api?type=wave&reversal=true&color=0:020A3A,35:1E1B7A,70:4C1D95,100:7C3AED&height=200&section=header&text=Suraj%20Chavan&fontSize=52&fontColor=ffffff&fontAlignY=36&desc=Data%20Analyst%20%E2%80%A2%20Business%20Analyst%20%E2%80%A2%20Curious%20Mind%20%E2%80%A2%20Problem%20Solver&descAlignY=58)
+
+![Footer](https://capsule-render.vercel.app/api?type=wave&reversal=true&color=0:020A3A,35:1E1B7A,70:4C1D95,100:7C3AED&height=120&section=footer)
+
+<details><summary>Code</summary>
+
+```markdown
+![Header](https://capsule-render.vercel.app/api?type=wave&reversal=true&color=0:020A3A,35:1E1B7A,70:4C1D95,100:7C3AED&height=200&section=header&text=Suraj%20Chavan&fontSize=52&fontColor=ffffff&fontAlignY=36&desc=Data%20Analyst%20%E2%80%A2%20Business%20Analyst%20%E2%80%A2%20Curious%20Mind%20%E2%80%A2%20Problem%20Solver&descAlignY=58)
+
+![Footer](https://capsule-render.vercel.app/api?type=wave&reversal=true&color=0:020A3A,35:1E1B7A,70:4C1D95,100:7C3AED&height=120&section=footer)
+```
+
+</details>
+
+## 85. Egg, layered indigo
+
+![Header](https://capsule-render.vercel.app/api?type=egg&color=0:020A3A,35:1E1B7A,70:4C1D95,100:7C3AED&height=200&section=header&text=Suraj%20Chavan&fontSize=52&fontColor=ffffff&fontAlignY=36&desc=Data%20Analyst%20%E2%80%A2%20Business%20Analyst%20%E2%80%A2%20Curious%20Mind%20%E2%80%A2%20Problem%20Solver&descAlignY=58)
+
+![Footer](https://capsule-render.vercel.app/api?type=egg&color=0:020A3A,35:1E1B7A,70:4C1D95,100:7C3AED&height=120&section=footer)
+
+<details><summary>Code</summary>
+
+```markdown
+![Header](https://capsule-render.vercel.app/api?type=egg&color=0:020A3A,35:1E1B7A,70:4C1D95,100:7C3AED&height=200&section=header&text=Suraj%20Chavan&fontSize=52&fontColor=ffffff&fontAlignY=36&desc=Data%20Analyst%20%E2%80%A2%20Business%20Analyst%20%E2%80%A2%20Curious%20Mind%20%E2%80%A2%20Problem%20Solver&descAlignY=58)
+
+![Footer](https://capsule-render.vercel.app/api?type=egg&color=0:020A3A,35:1E1B7A,70:4C1D95,100:7C3AED&height=120&section=footer)
+```
+
+</details>
+
+## 86. Egg, layered indigo, mirrored
+
+![Header](https://capsule-render.vercel.app/api?type=egg&reversal=true&color=0:020A3A,35:1E1B7A,70:4C1D95,100:7C3AED&height=200&section=header&text=Suraj%20Chavan&fontSize=52&fontColor=ffffff&fontAlignY=36&desc=Data%20Analyst%20%E2%80%A2%20Business%20Analyst%20%E2%80%A2%20Curious%20Mind%20%E2%80%A2%20Problem%20Solver&descAlignY=58)
+
+![Footer](https://capsule-render.vercel.app/api?type=egg&reversal=true&color=0:020A3A,35:1E1B7A,70:4C1D95,100:7C3AED&height=120&section=footer)
+
+<details><summary>Code</summary>
+
+```markdown
+![Header](https://capsule-render.vercel.app/api?type=egg&reversal=true&color=0:020A3A,35:1E1B7A,70:4C1D95,100:7C3AED&height=200&section=header&text=Suraj%20Chavan&fontSize=52&fontColor=ffffff&fontAlignY=36&desc=Data%20Analyst%20%E2%80%A2%20Business%20Analyst%20%E2%80%A2%20Curious%20Mind%20%E2%80%A2%20Problem%20Solver&descAlignY=58)
+
+![Footer](https://capsule-render.vercel.app/api?type=egg&reversal=true&color=0:020A3A,35:1E1B7A,70:4C1D95,100:7C3AED&height=120&section=footer)
+```
+
+</details>
+
+## 87. Shark, layered indigo
+
+![Header](https://capsule-render.vercel.app/api?type=shark&color=0:020A3A,35:1E1B7A,70:4C1D95,100:7C3AED&height=200&section=header&text=Suraj%20Chavan&fontSize=52&fontColor=ffffff&fontAlignY=36&desc=Data%20Analyst%20%E2%80%A2%20Business%20Analyst%20%E2%80%A2%20Curious%20Mind%20%E2%80%A2%20Problem%20Solver&descAlignY=58)
+
+![Footer](https://capsule-render.vercel.app/api?type=shark&color=0:020A3A,35:1E1B7A,70:4C1D95,100:7C3AED&height=120&section=footer)
+
+<details><summary>Code</summary>
+
+```markdown
+![Header](https://capsule-render.vercel.app/api?type=shark&color=0:020A3A,35:1E1B7A,70:4C1D95,100:7C3AED&height=200&section=header&text=Suraj%20Chavan&fontSize=52&fontColor=ffffff&fontAlignY=36&desc=Data%20Analyst%20%E2%80%A2%20Business%20Analyst%20%E2%80%A2%20Curious%20Mind%20%E2%80%A2%20Problem%20Solver&descAlignY=58)
+
+![Footer](https://capsule-render.vercel.app/api?type=shark&color=0:020A3A,35:1E1B7A,70:4C1D95,100:7C3AED&height=120&section=footer)
+```
+
+</details>
+
+## 88. Shark, layered indigo, mirrored
+
+![Header](https://capsule-render.vercel.app/api?type=shark&reversal=true&color=0:020A3A,35:1E1B7A,70:4C1D95,100:7C3AED&height=200&section=header&text=Suraj%20Chavan&fontSize=52&fontColor=ffffff&fontAlignY=36&desc=Data%20Analyst%20%E2%80%A2%20Business%20Analyst%20%E2%80%A2%20Curious%20Mind%20%E2%80%A2%20Problem%20Solver&descAlignY=58)
+
+![Footer](https://capsule-render.vercel.app/api?type=shark&reversal=true&color=0:020A3A,35:1E1B7A,70:4C1D95,100:7C3AED&height=120&section=footer)
+
+<details><summary>Code</summary>
+
+```markdown
+![Header](https://capsule-render.vercel.app/api?type=shark&reversal=true&color=0:020A3A,35:1E1B7A,70:4C1D95,100:7C3AED&height=200&section=header&text=Suraj%20Chavan&fontSize=52&fontColor=ffffff&fontAlignY=36&desc=Data%20Analyst%20%E2%80%A2%20Business%20Analyst%20%E2%80%A2%20Curious%20Mind%20%E2%80%A2%20Problem%20Solver&descAlignY=58)
+
+![Footer](https://capsule-render.vercel.app/api?type=shark&reversal=true&color=0:020A3A,35:1E1B7A,70:4C1D95,100:7C3AED&height=120&section=footer)
+```
+
+</details>
+
+## 89. Slice, layered indigo
+
+![Header](https://capsule-render.vercel.app/api?type=slice&color=0:020A3A,35:1E1B7A,70:4C1D95,100:7C3AED&height=200&section=header&text=Suraj%20Chavan&fontSize=52&fontColor=ffffff&fontAlignY=36&desc=Data%20Analyst%20%E2%80%A2%20Business%20Analyst%20%E2%80%A2%20Curious%20Mind%20%E2%80%A2%20Problem%20Solver&descAlignY=58)
+
+![Footer](https://capsule-render.vercel.app/api?type=slice&color=0:020A3A,35:1E1B7A,70:4C1D95,100:7C3AED&height=120&section=footer)
+
+<details><summary>Code</summary>
+
+```markdown
+![Header](https://capsule-render.vercel.app/api?type=slice&color=0:020A3A,35:1E1B7A,70:4C1D95,100:7C3AED&height=200&section=header&text=Suraj%20Chavan&fontSize=52&fontColor=ffffff&fontAlignY=36&desc=Data%20Analyst%20%E2%80%A2%20Business%20Analyst%20%E2%80%A2%20Curious%20Mind%20%E2%80%A2%20Problem%20Solver&descAlignY=58)
+
+![Footer](https://capsule-render.vercel.app/api?type=slice&color=0:020A3A,35:1E1B7A,70:4C1D95,100:7C3AED&height=120&section=footer)
+```
+
+</details>
+
+## 90. Slice, layered indigo, mirrored
+
+![Header](https://capsule-render.vercel.app/api?type=slice&reversal=true&color=0:020A3A,35:1E1B7A,70:4C1D95,100:7C3AED&height=200&section=header&text=Suraj%20Chavan&fontSize=52&fontColor=ffffff&fontAlignY=36&desc=Data%20Analyst%20%E2%80%A2%20Business%20Analyst%20%E2%80%A2%20Curious%20Mind%20%E2%80%A2%20Problem%20Solver&descAlignY=58)
+
+![Footer](https://capsule-render.vercel.app/api?type=slice&reversal=true&color=0:020A3A,35:1E1B7A,70:4C1D95,100:7C3AED&height=120&section=footer)
+
+<details><summary>Code</summary>
+
+```markdown
+![Header](https://capsule-render.vercel.app/api?type=slice&reversal=true&color=0:020A3A,35:1E1B7A,70:4C1D95,100:7C3AED&height=200&section=header&text=Suraj%20Chavan&fontSize=52&fontColor=ffffff&fontAlignY=36&desc=Data%20Analyst%20%E2%80%A2%20Business%20Analyst%20%E2%80%A2%20Curious%20Mind%20%E2%80%A2%20Problem%20Solver&descAlignY=58)
+
+![Footer](https://capsule-render.vercel.app/api?type=slice&reversal=true&color=0:020A3A,35:1E1B7A,70:4C1D95,100:7C3AED&height=120&section=footer)
+```
+
+</details>
+
+## 91. Soft, layered indigo
+
+![Header](https://capsule-render.vercel.app/api?type=soft&color=0:020A3A,35:1E1B7A,70:4C1D95,100:7C3AED&height=200&section=header&text=Suraj%20Chavan&fontSize=52&fontColor=ffffff&fontAlignY=36&desc=Data%20Analyst%20%E2%80%A2%20Business%20Analyst%20%E2%80%A2%20Curious%20Mind%20%E2%80%A2%20Problem%20Solver&descAlignY=58)
+
+![Footer](https://capsule-render.vercel.app/api?type=soft&color=0:020A3A,35:1E1B7A,70:4C1D95,100:7C3AED&height=120&section=footer)
+
+<details><summary>Code</summary>
+
+```markdown
+![Header](https://capsule-render.vercel.app/api?type=soft&color=0:020A3A,35:1E1B7A,70:4C1D95,100:7C3AED&height=200&section=header&text=Suraj%20Chavan&fontSize=52&fontColor=ffffff&fontAlignY=36&desc=Data%20Analyst%20%E2%80%A2%20Business%20Analyst%20%E2%80%A2%20Curious%20Mind%20%E2%80%A2%20Problem%20Solver&descAlignY=58)
+
+![Footer](https://capsule-render.vercel.app/api?type=soft&color=0:020A3A,35:1E1B7A,70:4C1D95,100:7C3AED&height=120&section=footer)
+```
+
+</details>
+
+## 92. Soft, layered indigo, mirrored
+
+![Header](https://capsule-render.vercel.app/api?type=soft&reversal=true&color=0:020A3A,35:1E1B7A,70:4C1D95,100:7C3AED&height=200&section=header&text=Suraj%20Chavan&fontSize=52&fontColor=ffffff&fontAlignY=36&desc=Data%20Analyst%20%E2%80%A2%20Business%20Analyst%20%E2%80%A2%20Curious%20Mind%20%E2%80%A2%20Problem%20Solver&descAlignY=58)
+
+![Footer](https://capsule-render.vercel.app/api?type=soft&reversal=true&color=0:020A3A,35:1E1B7A,70:4C1D95,100:7C3AED&height=120&section=footer)
+
+<details><summary>Code</summary>
+
+```markdown
+![Header](https://capsule-render.vercel.app/api?type=soft&reversal=true&color=0:020A3A,35:1E1B7A,70:4C1D95,100:7C3AED&height=200&section=header&text=Suraj%20Chavan&fontSize=52&fontColor=ffffff&fontAlignY=36&desc=Data%20Analyst%20%E2%80%A2%20Business%20Analyst%20%E2%80%A2%20Curious%20Mind%20%E2%80%A2%20Problem%20Solver&descAlignY=58)
+
+![Footer](https://capsule-render.vercel.app/api?type=soft&reversal=true&color=0:020A3A,35:1E1B7A,70:4C1D95,100:7C3AED&height=120&section=footer)
+```
+
+</details>
+
+## 93. Rounded, layered indigo
+
+![Header](https://capsule-render.vercel.app/api?type=rounded&color=0:020A3A,35:1E1B7A,70:4C1D95,100:7C3AED&height=200&section=header&text=Suraj%20Chavan&fontSize=52&fontColor=ffffff&fontAlignY=36&desc=Data%20Analyst%20%E2%80%A2%20Business%20Analyst%20%E2%80%A2%20Curious%20Mind%20%E2%80%A2%20Problem%20Solver&descAlignY=58)
+
+![Footer](https://capsule-render.vercel.app/api?type=rounded&color=0:020A3A,35:1E1B7A,70:4C1D95,100:7C3AED&height=120&section=footer)
+
+<details><summary>Code</summary>
+
+```markdown
+![Header](https://capsule-render.vercel.app/api?type=rounded&color=0:020A3A,35:1E1B7A,70:4C1D95,100:7C3AED&height=200&section=header&text=Suraj%20Chavan&fontSize=52&fontColor=ffffff&fontAlignY=36&desc=Data%20Analyst%20%E2%80%A2%20Business%20Analyst%20%E2%80%A2%20Curious%20Mind%20%E2%80%A2%20Problem%20Solver&descAlignY=58)
+
+![Footer](https://capsule-render.vercel.app/api?type=rounded&color=0:020A3A,35:1E1B7A,70:4C1D95,100:7C3AED&height=120&section=footer)
+```
+
+</details>
+
+## 94. Rounded, layered indigo, mirrored
+
+![Header](https://capsule-render.vercel.app/api?type=rounded&reversal=true&color=0:020A3A,35:1E1B7A,70:4C1D95,100:7C3AED&height=200&section=header&text=Suraj%20Chavan&fontSize=52&fontColor=ffffff&fontAlignY=36&desc=Data%20Analyst%20%E2%80%A2%20Business%20Analyst%20%E2%80%A2%20Curious%20Mind%20%E2%80%A2%20Problem%20Solver&descAlignY=58)
+
+![Footer](https://capsule-render.vercel.app/api?type=rounded&reversal=true&color=0:020A3A,35:1E1B7A,70:4C1D95,100:7C3AED&height=120&section=footer)
+
+<details><summary>Code</summary>
+
+```markdown
+![Header](https://capsule-render.vercel.app/api?type=rounded&reversal=true&color=0:020A3A,35:1E1B7A,70:4C1D95,100:7C3AED&height=200&section=header&text=Suraj%20Chavan&fontSize=52&fontColor=ffffff&fontAlignY=36&desc=Data%20Analyst%20%E2%80%A2%20Business%20Analyst%20%E2%80%A2%20Curious%20Mind%20%E2%80%A2%20Problem%20Solver&descAlignY=58)
+
+![Footer](https://capsule-render.vercel.app/api?type=rounded&reversal=true&color=0:020A3A,35:1E1B7A,70:4C1D95,100:7C3AED&height=120&section=footer)
+```
+
+</details>
+
+## 95. Rect, layered indigo
+
+![Header](https://capsule-render.vercel.app/api?type=rect&color=0:020A3A,35:1E1B7A,70:4C1D95,100:7C3AED&height=200&section=header&text=Suraj%20Chavan&fontSize=52&fontColor=ffffff&fontAlignY=36&desc=Data%20Analyst%20%E2%80%A2%20Business%20Analyst%20%E2%80%A2%20Curious%20Mind%20%E2%80%A2%20Problem%20Solver&descAlignY=58)
+
+![Footer](https://capsule-render.vercel.app/api?type=rect&color=0:020A3A,35:1E1B7A,70:4C1D95,100:7C3AED&height=120&section=footer)
+
+<details><summary>Code</summary>
+
+```markdown
+![Header](https://capsule-render.vercel.app/api?type=rect&color=0:020A3A,35:1E1B7A,70:4C1D95,100:7C3AED&height=200&section=header&text=Suraj%20Chavan&fontSize=52&fontColor=ffffff&fontAlignY=36&desc=Data%20Analyst%20%E2%80%A2%20Business%20Analyst%20%E2%80%A2%20Curious%20Mind%20%E2%80%A2%20Problem%20Solver&descAlignY=58)
+
+![Footer](https://capsule-render.vercel.app/api?type=rect&color=0:020A3A,35:1E1B7A,70:4C1D95,100:7C3AED&height=120&section=footer)
+```
+
+</details>
+
+## 96. Rect, layered indigo, mirrored
+
+![Header](https://capsule-render.vercel.app/api?type=rect&reversal=true&color=0:020A3A,35:1E1B7A,70:4C1D95,100:7C3AED&height=200&section=header&text=Suraj%20Chavan&fontSize=52&fontColor=ffffff&fontAlignY=36&desc=Data%20Analyst%20%E2%80%A2%20Business%20Analyst%20%E2%80%A2%20Curious%20Mind%20%E2%80%A2%20Problem%20Solver&descAlignY=58)
+
+![Footer](https://capsule-render.vercel.app/api?type=rect&reversal=true&color=0:020A3A,35:1E1B7A,70:4C1D95,100:7C3AED&height=120&section=footer)
+
+<details><summary>Code</summary>
+
+```markdown
+![Header](https://capsule-render.vercel.app/api?type=rect&reversal=true&color=0:020A3A,35:1E1B7A,70:4C1D95,100:7C3AED&height=200&section=header&text=Suraj%20Chavan&fontSize=52&fontColor=ffffff&fontAlignY=36&desc=Data%20Analyst%20%E2%80%A2%20Business%20Analyst%20%E2%80%A2%20Curious%20Mind%20%E2%80%A2%20Problem%20Solver&descAlignY=58)
+
+![Footer](https://capsule-render.vercel.app/api?type=rect&reversal=true&color=0:020A3A,35:1E1B7A,70:4C1D95,100:7C3AED&height=120&section=footer)
+```
+
+</details>
+
+## 97. Cylinder, layered indigo
+
+![Header](https://capsule-render.vercel.app/api?type=cylinder&color=0:020A3A,35:1E1B7A,70:4C1D95,100:7C3AED&height=200&section=header&text=Suraj%20Chavan&fontSize=52&fontColor=ffffff&fontAlignY=36&desc=Data%20Analyst%20%E2%80%A2%20Business%20Analyst%20%E2%80%A2%20Curious%20Mind%20%E2%80%A2%20Problem%20Solver&descAlignY=58)
+
+![Footer](https://capsule-render.vercel.app/api?type=cylinder&color=0:020A3A,35:1E1B7A,70:4C1D95,100:7C3AED&height=120&section=footer)
+
+<details><summary>Code</summary>
+
+```markdown
+![Header](https://capsule-render.vercel.app/api?type=cylinder&color=0:020A3A,35:1E1B7A,70:4C1D95,100:7C3AED&height=200&section=header&text=Suraj%20Chavan&fontSize=52&fontColor=ffffff&fontAlignY=36&desc=Data%20Analyst%20%E2%80%A2%20Business%20Analyst%20%E2%80%A2%20Curious%20Mind%20%E2%80%A2%20Problem%20Solver&descAlignY=58)
+
+![Footer](https://capsule-render.vercel.app/api?type=cylinder&color=0:020A3A,35:1E1B7A,70:4C1D95,100:7C3AED&height=120&section=footer)
+```
+
+</details>
+
+## 98. Cylinder, layered indigo, mirrored
+
+![Header](https://capsule-render.vercel.app/api?type=cylinder&reversal=true&color=0:020A3A,35:1E1B7A,70:4C1D95,100:7C3AED&height=200&section=header&text=Suraj%20Chavan&fontSize=52&fontColor=ffffff&fontAlignY=36&desc=Data%20Analyst%20%E2%80%A2%20Business%20Analyst%20%E2%80%A2%20Curious%20Mind%20%E2%80%A2%20Problem%20Solver&descAlignY=58)
+
+![Footer](https://capsule-render.vercel.app/api?type=cylinder&reversal=true&color=0:020A3A,35:1E1B7A,70:4C1D95,100:7C3AED&height=120&section=footer)
+
+<details><summary>Code</summary>
+
+```markdown
+![Header](https://capsule-render.vercel.app/api?type=cylinder&reversal=true&color=0:020A3A,35:1E1B7A,70:4C1D95,100:7C3AED&height=200&section=header&text=Suraj%20Chavan&fontSize=52&fontColor=ffffff&fontAlignY=36&desc=Data%20Analyst%20%E2%80%A2%20Business%20Analyst%20%E2%80%A2%20Curious%20Mind%20%E2%80%A2%20Problem%20Solver&descAlignY=58)
+
+![Footer](https://capsule-render.vercel.app/api?type=cylinder&reversal=true&color=0:020A3A,35:1E1B7A,70:4C1D95,100:7C3AED&height=120&section=footer)
+```
+
+</details>
+
+## 99. Venom, layered indigo
+
+![Header](https://capsule-render.vercel.app/api?type=venom&color=0:020A3A,35:1E1B7A,70:4C1D95,100:7C3AED&height=200&section=header&text=Suraj%20Chavan&fontSize=52&fontColor=ffffff&fontAlignY=36&desc=Data%20Analyst%20%E2%80%A2%20Business%20Analyst%20%E2%80%A2%20Curious%20Mind%20%E2%80%A2%20Problem%20Solver&descAlignY=58)
+
+![Footer](https://capsule-render.vercel.app/api?type=venom&color=0:020A3A,35:1E1B7A,70:4C1D95,100:7C3AED&height=120&section=footer)
+
+<details><summary>Code</summary>
+
+```markdown
+![Header](https://capsule-render.vercel.app/api?type=venom&color=0:020A3A,35:1E1B7A,70:4C1D95,100:7C3AED&height=200&section=header&text=Suraj%20Chavan&fontSize=52&fontColor=ffffff&fontAlignY=36&desc=Data%20Analyst%20%E2%80%A2%20Business%20Analyst%20%E2%80%A2%20Curious%20Mind%20%E2%80%A2%20Problem%20Solver&descAlignY=58)
+
+![Footer](https://capsule-render.vercel.app/api?type=venom&color=0:020A3A,35:1E1B7A,70:4C1D95,100:7C3AED&height=120&section=footer)
+```
+
+</details>
+
+## 100. Venom, layered indigo, mirrored
+
+![Header](https://capsule-render.vercel.app/api?type=venom&reversal=true&color=0:020A3A,35:1E1B7A,70:4C1D95,100:7C3AED&height=200&section=header&text=Suraj%20Chavan&fontSize=52&fontColor=ffffff&fontAlignY=36&desc=Data%20Analyst%20%E2%80%A2%20Business%20Analyst%20%E2%80%A2%20Curious%20Mind%20%E2%80%A2%20Problem%20Solver&descAlignY=58)
+
+![Footer](https://capsule-render.vercel.app/api?type=venom&reversal=true&color=0:020A3A,35:1E1B7A,70:4C1D95,100:7C3AED&height=120&section=footer)
+
+<details><summary>Code</summary>
+
+```markdown
+![Header](https://capsule-render.vercel.app/api?type=venom&reversal=true&color=0:020A3A,35:1E1B7A,70:4C1D95,100:7C3AED&height=200&section=header&text=Suraj%20Chavan&fontSize=52&fontColor=ffffff&fontAlignY=36&desc=Data%20Analyst%20%E2%80%A2%20Business%20Analyst%20%E2%80%A2%20Curious%20Mind%20%E2%80%A2%20Problem%20Solver&descAlignY=58)
+
+![Footer](https://capsule-render.vercel.app/api?type=venom&reversal=true&color=0:020A3A,35:1E1B7A,70:4C1D95,100:7C3AED&height=120&section=footer)
 ```
 
 </details>
