@@ -24,7 +24,6 @@ This space is where I share my learning journey, projects, and experiences as I 
 
 ## 🎯 What Keeps Me Hooked
 
-| | |
 |---|---|
 | 🔍 | Exploring data to find hidden patterns |
 | 💻 | Writing SQL and managing databases |
