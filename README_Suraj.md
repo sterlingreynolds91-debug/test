@@ -12,6 +12,7 @@
 
 </div>
 ---
+
 ### 👋 About Me
 
 I'm **Suraj Chavan**, a **Computer Science and Engineering graduate** and a **Data Analyst** passionate about helping businesses make faster, data-driven decisions using **Power BI, Tableau, Excel, SQL, and Python**.
@@ -56,6 +57,7 @@ This space is where I share my learning journey, projects, and experiences as I 
 
 🍪 **You bring the curiosity, I'll bring the code.** 💻
 ---
+
 ## 🛠️ Tech Stack
 
 ### 💻 Programming & Query Languages
