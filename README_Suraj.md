@@ -1,6 +1,6 @@
 <div align="center">
 
-![Header](https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:2C5364,100:2F81F7&height=200&section=header&text=Suraj%20Chavan&fontSize=52&fontColor=ffffff&fontAlignY=36&desc=Data%20Analyst%20%E2%80%A2%20Business%20Analyst%20%E2%80%A2%20Curious%20Mind%20%E2%80%A2%20Problem%20Solver&descAlignY=58)
+![Header](https://capsule-render.vercel.app/api?type=waving&reversal=true&color=0:1C0C31,50:57176D,100:B6209E&height=200&section=header&text=Suraj%20Chavan&fontSize=52&fontColor=ffffff&fontAlignY=36&desc=Data%20Analyst%20%E2%80%A2%20Business%20Analyst%20%E2%80%A2%20Curious%20Mind%20%E2%80%A2%20Problem%20Solver&descAlignY=58)
 
 # 🌟 Hey there, 😃 I'm Suraj 👋
 
@@ -109,6 +109,6 @@ This space is where I share my learning journey, projects, and experiences as I 
 
 ### ✨ *Let's learn, build and grow together, one commit at a time.* ✨
 
-![Footer](https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:2C5364,100:2F81F7&height=120&section=footer)
+![Footer](https://capsule-render.vercel.app/api?type=waving&reversal=true&color=0:1C0C31,50:57176D,100:B6209E&height=120&section=footer)
 
 </div>
