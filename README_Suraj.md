@@ -4,7 +4,7 @@
 
 # 🌟 Hey there, 😃 I'm Suraj 👋
 
-![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=20&pause=1000&color=2F81F7&width=650&lines=Data+Analyst+·+Business+Analyst;SQL+%7C+Python+%7C+Power+BI+%7C+Tableau;Business+Intelligence+Enthusiast;Turning+Data+into+Actionable+Insights)
+![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=20&pause=1000&color=2F81F7&center=true&vCenter=true&width=650&lines=Data+Analyst+·+Business+Analyst;SQL+%7C+Python+%7C+Power+BI+%7C+Tableau;Business+Intelligence+Enthusiast;Turning+Data+into+Actionable+Insights)
 
 **📊 Data Analyst &nbsp;•&nbsp; Business Analyst &nbsp;•&nbsp; SQL &nbsp;•&nbsp; Python &nbsp;•&nbsp; Power BI &nbsp;•&nbsp; Tableau**
 
