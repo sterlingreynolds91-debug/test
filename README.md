@@ -1,4 +1,4 @@
-![Header](./076.svg)
+![Header](https://raw.githubusercontent.com/surajrc4/surajrc4/main/076.svg)
 
 # 100 dark blue and violet banner styles
 
